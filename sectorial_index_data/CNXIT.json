@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-16T09:15:00.000",
-        "symbol":"NSE:CNXIT",
-        "open":29920.65039063,
-        "high":30125.19921875,
-        "low":29812.90039063,
-        "close":29951.5,
-        "volume":18105458.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-17T09:15:00.000",
         "symbol":"NSE:CNXIT",
         "open":29810.44921875,
@@ -10985,7 +10974,7 @@
         "high":33386.95,
         "low":32494.35,
         "close":33386.95,
-        "volume":61302537.0,
+        "volume":63445941.0,
         "timeframe":"D"
     },
     {
@@ -10996,19 +10985,19 @@
         "high":33379.6,
         "low":32754.25,
         "close":32758.1,
-        "volume":44305318.0,
+        "volume":46293890.0,
         "timeframe":"D"
     },
     {
-        "Timeframe":"W",
-        "datetime":"2007-10-01T09:15:00.000",
+        "Timeframe":"D",
+        "datetime":"2026-11-30T09:15:00.000",
         "symbol":"NSE:CNXIT",
-        "open":4813.35009766,
-        "high":4943.64990234,
-        "low":4696.0,
-        "close":4868.45019531,
-        "volume":47757000.0,
-        "timeframe":"W"
+        "open":32948.45,
+        "high":33443.75,
+        "low":32548.55,
+        "close":33443.7,
+        "volume":97886456.0,
+        "timeframe":"D"
     },
     {
         "Timeframe":"W",
@@ -21996,7 +21985,18 @@
         "high":33386.95,
         "low":31581.5,
         "close":32758.1,
-        "volume":186732480.0,
+        "volume":190864456.0,
+        "timeframe":"W"
+    },
+    {
+        "Timeframe":"W",
+        "datetime":"2026-11-30T09:15:00.000",
+        "symbol":"NSE:CNXIT",
+        "open":32948.45,
+        "high":33443.75,
+        "low":32548.55,
+        "close":33443.7,
+        "volume":97886456.0,
         "timeframe":"W"
     },
     {
@@ -26076,8 +26076,8 @@
         "open":32773.8,
         "high":33616.2,
         "low":30500.75,
-        "close":32758.1,
-        "volume":650324457.0,
+        "close":33443.7,
+        "volume":752342889.0,
         "timeframe":"M"
     }
 ]
