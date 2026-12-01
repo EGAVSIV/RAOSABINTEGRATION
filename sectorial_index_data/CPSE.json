@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:CPSE",
-        "open":2829.3,
-        "high":2845.95,
-        "low":2824.7,
-        "close":2836.3501,
-        "volume":0.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:CPSE",
         "open":2839.0,
@@ -10996,6 +10985,17 @@
         "high":6393.6,
         "low":6253.6,
         "close":6393.6,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CPSE",
+        "open":6405.4,
+        "high":6406.8,
+        "low":6330.8,
+        "close":6360.85,
         "volume":0.0,
         "timeframe":"D"
     },
@@ -21993,9 +21993,9 @@
         "datetime":"2026-11-30T09:15:00.000",
         "symbol":"NSE:CPSE",
         "open":6278.55,
-        "high":6393.6,
+        "high":6406.8,
         "low":6253.6,
-        "close":6393.6,
+        "close":6360.85,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -25021,6 +25021,17 @@
         "high":6393.6,
         "low":6092.25,
         "close":6393.6,
+        "volume":0.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CPSE",
+        "open":6405.4,
+        "high":6406.8,
+        "low":6330.8,
+        "close":6360.85,
         "volume":0.0,
         "timeframe":"M"
     }

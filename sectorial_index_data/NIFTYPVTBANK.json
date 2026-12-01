@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:NIFTYPVTBANK",
-        "open":21578.9,
-        "high":21693.3,
-        "low":21562.4,
-        "close":21616.8,
-        "volume":175314150.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:NIFTYPVTBANK",
         "open":21659.0,
@@ -10997,6 +10986,17 @@
         "low":31198.05,
         "close":31765.6,
         "volume":279544673.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTYPVTBANK",
+        "open":31633.45,
+        "high":31840.75,
+        "low":31444.8,
+        "close":31653.6,
+        "volume":186298548.0,
         "timeframe":"D"
     },
     {
@@ -21993,10 +21993,10 @@
         "datetime":"2026-11-30T09:15:00.000",
         "symbol":"NSE:NIFTYPVTBANK",
         "open":31272.25,
-        "high":31765.6,
+        "high":31840.75,
         "low":31198.05,
-        "close":31765.6,
-        "volume":279544673.0,
+        "close":31653.6,
+        "volume":465843221.0,
         "timeframe":"W"
     },
     {
@@ -24857,6 +24857,17 @@
         "low":26811.25,
         "close":31765.6,
         "volume":5677340249.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTYPVTBANK",
+        "open":31633.45,
+        "high":31840.75,
+        "low":31444.8,
+        "close":31653.6,
+        "volume":186298548.0,
         "timeframe":"M"
     }
 ]

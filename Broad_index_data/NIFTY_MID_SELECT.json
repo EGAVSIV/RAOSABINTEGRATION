@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "Original_Index":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:NIFTY_MID_SELECT",
-        "open":7243.3501,
-        "high":7253.3999,
-        "low":7205.4502,
-        "close":7234.75,
-        "volume":241649839.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "Original_Index":"2022-11-18T09:15:00.000",
         "symbol":"NSE:NIFTY_MID_SELECT",
         "open":7256.25,
@@ -11000,6 +10989,17 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "Original_Index":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY_MID_SELECT",
+        "open":14603.4,
+        "high":14664.6,
+        "low":14522.45,
+        "close":14604.7,
+        "volume":251508327.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "Original_Index":"2022-01-10T09:15:00.000",
         "symbol":"NSE:NIFTY_MID_SELECT",
@@ -13809,10 +13809,10 @@
         "Original_Index":"2026-11-30T09:15:00.000",
         "symbol":"NSE:NIFTY_MID_SELECT",
         "open":14459.05,
-        "high":14664.55,
+        "high":14664.6,
         "low":14443.6,
-        "close":14664.55,
-        "volume":467180138.0,
+        "close":14604.7,
+        "volume":718688465.0,
         "timeframe":"W"
     },
     {
@@ -14462,6 +14462,17 @@
         "low":13229.1,
         "close":14664.55,
         "volume":6365588529.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "Original_Index":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY_MID_SELECT",
+        "open":14603.4,
+        "high":14664.6,
+        "low":14522.45,
+        "close":14604.7,
+        "volume":251508327.0,
         "timeframe":"M"
     }
 ]

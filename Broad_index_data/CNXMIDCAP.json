@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "Original_Index":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:CNXMIDCAP",
-        "open":31165.15,
-        "high":31184.1,
-        "low":30997.35,
-        "close":31072.0,
-        "volume":733944520.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "Original_Index":"2022-11-18T09:15:00.000",
         "symbol":"NSE:CNXMIDCAP",
         "open":31162.8,
@@ -10997,6 +10986,17 @@
         "low":62159.1,
         "close":62976.7,
         "volume":1283373439.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "Original_Index":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXMIDCAP",
+        "open":62954.15,
+        "high":62954.15,
+        "low":62554.2,
+        "close":62725.5,
+        "volume":558117826.0,
         "timeframe":"D"
     },
     {
@@ -21995,8 +21995,8 @@
         "open":62258.05,
         "high":62981.45,
         "low":62159.1,
-        "close":62976.7,
-        "volume":1283373439.0,
+        "close":62725.5,
+        "volume":1841491265.0,
         "timeframe":"W"
     },
     {
@@ -25418,6 +25418,17 @@
         "low":57469.75,
         "close":62976.7,
         "volume":13718651714.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "Original_Index":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXMIDCAP",
+        "open":62954.15,
+        "high":62954.15,
+        "low":62554.2,
+        "close":62725.5,
+        "volume":558117826.0,
         "timeframe":"M"
     }
 ]

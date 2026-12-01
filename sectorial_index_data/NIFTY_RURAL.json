@@ -5335,6 +5335,17 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY_RURAL",
+        "open":15693.75,
+        "high":15711.7,
+        "low":15523.95,
+        "close":15557.2,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2024-12-16T09:15:00.000",
         "symbol":"NSE:NIFTY_RURAL",
@@ -6462,8 +6473,8 @@
         "symbol":"NSE:NIFTY_RURAL",
         "open":15568.55,
         "high":15728.95,
-        "low":15551.5,
-        "close":15728.95,
+        "low":15523.95,
+        "close":15557.2,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -6728,6 +6739,17 @@
         "high":15928.35,
         "low":14126.45,
         "close":15728.95,
+        "volume":0.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY_RURAL",
+        "open":15693.75,
+        "high":15711.7,
+        "low":15523.95,
+        "close":15557.2,
         "volume":0.0,
         "timeframe":"M"
     }

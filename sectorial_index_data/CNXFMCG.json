@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:CNXFMCG",
-        "open":43923.3984375,
-        "high":44084.80078125,
-        "low":43775.44921875,
-        "close":43845.1015625,
-        "volume":23898468.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:CNXFMCG",
         "open":43915.6484375,
@@ -10997,6 +10986,17 @@
         "low":49304.85,
         "close":49632.1,
         "volume":67030900.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXFMCG",
+        "open":49555.6,
+        "high":49781.6,
+        "low":49388.55,
+        "close":49628.3,
+        "volume":37799143.0,
         "timeframe":"D"
     },
     {
@@ -21995,8 +21995,8 @@
         "open":49331.4,
         "high":49964.0,
         "low":49304.85,
-        "close":49632.1,
-        "volume":67030900.0,
+        "close":49628.3,
+        "volume":104830043.0,
         "timeframe":"W"
     },
     {
@@ -26078,6 +26078,17 @@
         "low":43537.0,
         "close":49632.1,
         "volume":922794468.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXFMCG",
+        "open":49555.6,
+        "high":49781.6,
+        "low":49388.55,
+        "close":49628.3,
+        "volume":37799143.0,
         "timeframe":"M"
     }
 ]

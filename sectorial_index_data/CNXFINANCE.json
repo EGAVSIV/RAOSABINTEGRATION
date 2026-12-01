@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:CNXFINANCE",
-        "open":19079.09960938,
-        "high":19193.40039063,
-        "low":19043.80078125,
-        "close":19077.0,
-        "volume":75433904.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:CNXFINANCE",
         "open":19112.44921875,
@@ -11000,6 +10989,17 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXFINANCE",
+        "open":28896.3,
+        "high":29031.6,
+        "low":28768.45,
+        "close":28823.7,
+        "volume":145042876.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2011-09-05T09:15:00.000",
         "symbol":"NSE:CNXFINANCE",
@@ -19751,8 +19751,8 @@
         "open":28592.45,
         "high":29041.55,
         "low":28537.95,
-        "close":29041.55,
-        "volume":195051695.0,
+        "close":28823.7,
+        "volume":340094571.0,
         "timeframe":"W"
     },
     {
@@ -21766,6 +21766,17 @@
         "low":24690.2,
         "close":29041.55,
         "volume":3313963931.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXFINANCE",
+        "open":28896.3,
+        "high":29031.6,
+        "low":28768.45,
+        "close":28823.7,
+        "volume":145042876.0,
         "timeframe":"M"
     }
 ]

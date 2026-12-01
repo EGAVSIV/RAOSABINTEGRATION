@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:CNXMEDIA",
-        "open":2021.4,
-        "high":2023.85,
-        "low":1994.95,
-        "close":1999.9,
-        "volume":12738304.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:CNXMEDIA",
         "open":2006.55,
@@ -10997,6 +10986,17 @@
         "low":1662.0,
         "close":1666.7,
         "volume":18578403.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXMEDIA",
+        "open":1664.15,
+        "high":1688.05,
+        "low":1662.95,
+        "close":1678.45,
+        "volume":17549004.0,
         "timeframe":"D"
     },
     {
@@ -21995,8 +21995,8 @@
         "open":1679.95,
         "high":1690.4,
         "low":1662.0,
-        "close":1666.7,
-        "volume":18578403.0,
+        "close":1678.45,
+        "volume":36127407.0,
         "timeframe":"W"
     },
     {
@@ -24769,6 +24769,17 @@
         "low":1614.85,
         "close":1666.7,
         "volume":748813911.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXMEDIA",
+        "open":1664.15,
+        "high":1688.05,
+        "low":1662.95,
+        "close":1678.45,
+        "volume":17549004.0,
         "timeframe":"M"
     }
 ]

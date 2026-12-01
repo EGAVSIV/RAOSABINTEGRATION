@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:NIFTY_OIL_AND_GAS",
-        "open":8291.55,
-        "high":8342.2,
-        "low":8248.9,
-        "close":8271.5,
-        "volume":47030696.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:NIFTY_OIL_AND_GAS",
         "open":8295.85,
@@ -11000,6 +10989,17 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY_OIL_AND_GAS",
+        "open":11446.1,
+        "high":11485.7,
+        "low":11410.8,
+        "close":11412.05,
+        "volume":84834460.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2021-08-09T09:15:00.000",
         "symbol":"NSE:NIFTY_OIL_AND_GAS",
@@ -14053,8 +14053,8 @@
         "open":11484.15,
         "high":11491.3,
         "low":11382.05,
-        "close":11489.75,
-        "volume":113344941.0,
+        "close":11412.05,
+        "volume":198179401.0,
         "timeframe":"W"
     },
     {
@@ -14759,6 +14759,17 @@
         "low":10512.35,
         "close":11489.75,
         "volume":1699001939.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY_OIL_AND_GAS",
+        "open":11446.1,
+        "high":11485.7,
+        "low":11410.8,
+        "close":11412.05,
+        "volume":84834460.0,
         "timeframe":"M"
     }
 ]

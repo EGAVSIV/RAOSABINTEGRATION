@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:CNXPHARMA",
-        "open":13021.90039063,
-        "high":13053.79980469,
-        "low":12924.54980469,
-        "close":12948.25,
-        "volume":10156152.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:CNXPHARMA",
         "open":12980.15039063,
@@ -10997,6 +10986,17 @@
         "low":28922.1,
         "close":29713.9,
         "volume":41718016.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXPHARMA",
+        "open":29627.0,
+        "high":29681.85,
+        "low":29395.9,
+        "close":29603.55,
+        "volume":33559489.0,
         "timeframe":"D"
     },
     {
@@ -21995,8 +21995,8 @@
         "open":29103.8,
         "high":29713.9,
         "low":28922.1,
-        "close":29713.9,
-        "volume":41718016.0,
+        "close":29603.55,
+        "volume":75277505.0,
         "timeframe":"W"
     },
     {
@@ -25418,6 +25418,17 @@
         "low":26907.3,
         "close":29713.9,
         "volume":555701296.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXPHARMA",
+        "open":29627.0,
+        "high":29681.85,
+        "low":29395.9,
+        "close":29603.55,
+        "volume":33559489.0,
         "timeframe":"M"
     }
 ]

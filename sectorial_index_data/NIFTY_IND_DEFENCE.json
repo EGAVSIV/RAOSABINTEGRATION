@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-18T09:15:00.000",
-        "symbol":"NSE:NIFTY_IND_DEFENCE",
-        "open":2264.91,
-        "high":2264.91,
-        "low":2264.91,
-        "close":2264.91,
-        "volume":0.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-21T09:15:00.000",
         "symbol":"NSE:NIFTY_IND_DEFENCE",
         "open":2248.8,
@@ -11000,6 +10989,17 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY_IND_DEFENCE",
+        "open":9503.0,
+        "high":9686.45,
+        "low":9501.75,
+        "close":9666.25,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2018-04-02T09:15:00.000",
         "symbol":"NSE:NIFTY_IND_DEFENCE",
@@ -15976,9 +15976,9 @@
         "datetime":"2026-11-30T09:15:00.000",
         "symbol":"NSE:NIFTY_IND_DEFENCE",
         "open":9305.5,
-        "high":9558.2,
+        "high":9686.45,
         "low":9292.2,
-        "close":9467.75,
+        "close":9666.25,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -17123,6 +17123,17 @@
         "high":9558.2,
         "low":8694.8,
         "close":9467.75,
+        "volume":0.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY_IND_DEFENCE",
+        "open":9503.0,
+        "high":9686.45,
+        "low":9501.75,
+        "close":9666.25,
         "volume":0.0,
         "timeframe":"M"
     }

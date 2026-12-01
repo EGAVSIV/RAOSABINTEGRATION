@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:CNXIT",
-        "open":29810.44921875,
-        "high":29838.59960938,
-        "low":29610.09960938,
-        "close":29681.40039063,
-        "volume":13954152.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:CNXIT",
         "open":29739.19921875,
@@ -10997,6 +10986,17 @@
         "low":32548.55,
         "close":33443.7,
         "volume":97886456.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXIT",
+        "open":33197.4,
+        "high":33373.8,
+        "low":32765.0,
+        "close":33293.75,
+        "volume":33579670.0,
         "timeframe":"D"
     },
     {
@@ -21995,8 +21995,8 @@
         "open":32948.45,
         "high":33443.75,
         "low":32548.55,
-        "close":33443.7,
-        "volume":97886456.0,
+        "close":33293.75,
+        "volume":131466126.0,
         "timeframe":"W"
     },
     {
@@ -26078,6 +26078,17 @@
         "low":30500.75,
         "close":33443.7,
         "volume":752342889.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXIT",
+        "open":33197.4,
+        "high":33373.8,
+        "low":32765.0,
+        "close":33293.75,
+        "volume":33579670.0,
         "timeframe":"M"
     }
 ]

@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "Original_Index":"2022-11-18T09:15:00.000",
-        "symbol":"NSE:BANKNIFTY",
-        "open":42545.75,
-        "high":42590.75,
-        "low":42223.699,
-        "close":42437.449,
-        "volume":280077146.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "Original_Index":"2022-11-21T09:15:00.000",
         "symbol":"NSE:BANKNIFTY",
         "open":42286.949,
@@ -10997,6 +10986,17 @@
         "low":63478.75,
         "close":64787.15,
         "volume":408846148.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "Original_Index":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:BANKNIFTY",
+        "open":64361.25,
+        "high":64663.0,
+        "low":64015.15,
+        "close":64168.05,
+        "volume":271887520.0,
         "timeframe":"D"
     },
     {
@@ -21995,8 +21995,8 @@
         "open":63574.45,
         "high":64787.15,
         "low":63478.75,
-        "close":64787.15,
-        "volume":408846148.0,
+        "close":64168.05,
+        "volume":680733668.0,
         "timeframe":"W"
     },
     {
@@ -25550,6 +25550,17 @@
         "low":54582.0,
         "close":64787.15,
         "volume":7758442052.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "Original_Index":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:BANKNIFTY",
+        "open":64361.25,
+        "high":64663.0,
+        "low":64015.15,
+        "close":64168.05,
+        "volume":271887520.0,
         "timeframe":"M"
     }
 ]

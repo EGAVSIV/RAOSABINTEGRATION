@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "Original_Index":"2022-11-18T09:15:00.000",
-        "symbol":"NSE:NIFTY",
-        "open":18382.949,
-        "high":18394.6,
-        "low":18209.801,
-        "close":18307.65,
-        "volume":198794846.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "Original_Index":"2022-11-21T09:15:00.000",
         "symbol":"NSE:NIFTY",
         "open":18246.4,
@@ -10997,6 +10986,17 @@
         "low":25729.65,
         "close":26150.55,
         "volume":527808821.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "Original_Index":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY",
+        "open":26032.95,
+        "high":26077.15,
+        "low":25864.35,
+        "close":25893.25,
+        "volume":402181052.0,
         "timeframe":"D"
     },
     {
@@ -21995,8 +21995,8 @@
         "open":25785.7,
         "high":26150.55,
         "low":25729.65,
-        "close":26150.55,
-        "volume":527808821.0,
+        "close":25893.25,
+        "volume":929989873.0,
         "timeframe":"W"
     },
     {
@@ -26803,7 +26803,18 @@
         "high":26150.55,
         "low":23207.05,
         "close":26150.55,
-        "volume":7775771721.0,
+        "volume":7773628317.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "Original_Index":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY",
+        "open":26032.95,
+        "high":26077.15,
+        "low":25864.35,
+        "close":25893.25,
+        "volume":402181052.0,
         "timeframe":"M"
     }
 ]

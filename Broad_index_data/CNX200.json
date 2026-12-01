@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "Original_Index":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:CNX200",
-        "open":9683.04980469,
-        "high":9703.95019531,
-        "low":9647.40039063,
-        "close":9662.5,
-        "volume":1002304000.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "Original_Index":"2022-11-18T09:15:00.000",
         "symbol":"NSE:CNX200",
         "open":9685.75,
@@ -10997,6 +10986,17 @@
         "low":14563.4,
         "close":14783.95,
         "volume":2539326521.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "Original_Index":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNX200",
+        "open":14732.95,
+        "high":14751.6,
+        "low":14648.8,
+        "close":14670.75,
+        "volume":1594598539.0,
         "timeframe":"D"
     },
     {
@@ -21995,8 +21995,8 @@
         "open":14588.15,
         "high":14785.9,
         "low":14563.4,
-        "close":14783.95,
-        "volume":2539326521.0,
+        "close":14670.75,
+        "volume":4133925060.0,
         "timeframe":"W"
     },
     {
@@ -25022,6 +25022,17 @@
         "low":13261.55,
         "close":14783.95,
         "volume":32664532168.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "Original_Index":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNX200",
+        "open":14732.95,
+        "high":14751.6,
+        "low":14648.8,
+        "close":14670.75,
+        "volume":1594598539.0,
         "timeframe":"M"
     }
 ]

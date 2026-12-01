@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:CNXENERGY",
-        "open":26731.34960938,
-        "high":26872.55078125,
-        "low":26502.65039063,
-        "close":26584.19921875,
-        "volume":60392000.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:CNXENERGY",
         "open":26655.59960938,
@@ -10997,6 +10986,17 @@
         "low":37002.3,
         "close":37515.05,
         "volume":430862278.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXENERGY",
+        "open":37447.9,
+        "high":37611.3,
+        "low":37289.7,
+        "close":37456.55,
+        "volume":385028712.0,
         "timeframe":"D"
     },
     {
@@ -21993,10 +21993,10 @@
         "datetime":"2026-11-30T09:15:00.000",
         "symbol":"NSE:CNXENERGY",
         "open":37104.65,
-        "high":37515.4,
+        "high":37611.3,
         "low":37002.3,
-        "close":37515.05,
-        "volume":430862278.0,
+        "close":37456.55,
+        "volume":815890990.0,
         "timeframe":"W"
     },
     {
@@ -25418,6 +25418,17 @@
         "low":35265.5,
         "close":37515.05,
         "volume":6301490848.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXENERGY",
+        "open":37447.9,
+        "high":37611.3,
+        "low":37289.7,
+        "close":37456.55,
+        "volume":385028712.0,
         "timeframe":"M"
     }
 ]

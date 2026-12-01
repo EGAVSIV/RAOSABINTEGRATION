@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:NIFTY_HEALTHCARE",
-        "open":8271.8,
-        "high":8287.8,
-        "low":8194.0,
-        "close":8210.4,
-        "volume":22773560.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:NIFTY_HEALTHCARE",
         "open":8234.5,
@@ -11000,6 +10989,17 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY_HEALTHCARE",
+        "open":18078.4,
+        "high":18078.4,
+        "low":17926.5,
+        "close":18004.05,
+        "volume":24871453.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2021-08-09T09:15:00.000",
         "symbol":"NSE:NIFTY_HEALTHCARE",
@@ -14053,8 +14053,8 @@
         "open":17828.2,
         "high":18123.15,
         "low":17709.3,
-        "close":18123.15,
-        "volume":38759784.0,
+        "close":18004.05,
+        "volume":63631237.0,
         "timeframe":"W"
     },
     {
@@ -14759,6 +14759,17 @@
         "low":16365.2,
         "close":18123.15,
         "volume":503631406.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:NIFTY_HEALTHCARE",
+        "open":18078.4,
+        "high":18078.4,
+        "low":17926.5,
+        "close":18004.05,
+        "volume":24871453.0,
         "timeframe":"M"
     }
 ]

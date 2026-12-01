@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T09:15:00.000",
-        "symbol":"NSE:CNXCONSUMPTION",
-        "open":7803.1499,
-        "high":7806.5,
-        "low":7721.5,
-        "close":7736.0498,
-        "volume":0.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-18T09:15:00.000",
         "symbol":"NSE:CNXCONSUMPTION",
         "open":7754.6499,
@@ -10996,6 +10985,17 @@
         "high":12452.3,
         "low":12298.9,
         "close":12452.3,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXCONSUMPTION",
+        "open":12428.25,
+        "high":12442.05,
+        "low":12287.7,
+        "close":12325.65,
         "volume":0.0,
         "timeframe":"D"
     },
@@ -21994,8 +21994,8 @@
         "symbol":"NSE:CNXCONSUMPTION",
         "open":12331.35,
         "high":12452.3,
-        "low":12298.9,
-        "close":12452.3,
+        "low":12287.7,
+        "close":12325.65,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -24757,6 +24757,17 @@
         "high":12490.6,
         "low":11142.85,
         "close":12452.3,
+        "volume":0.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T09:15:00.000",
+        "symbol":"NSE:CNXCONSUMPTION",
+        "open":12428.25,
+        "high":12442.05,
+        "low":12287.7,
+        "close":12325.65,
         "volume":0.0,
         "timeframe":"M"
     }
