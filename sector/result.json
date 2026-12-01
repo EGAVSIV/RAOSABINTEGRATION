@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T03:35:27.934119",
-  "generated_at_utc": "2026-12-01T22:05:27.934131+00:00",
+  "generated_at": "2026-12-02T04:15:21.450478",
+  "generated_at_utc": "2026-12-01T22:45:21.450492+00:00",
   "meta": {
     "benchmark": "NIFTY",
     "latest_date": "2026-12-01",
@@ -1842,28 +1842,7 @@
       "rs_rank": 5
     }
   ],
-  "rotation_alerts": [
-    {
-      "sector": "NIFTY_CORP_MAATR",
-      "from": "Leading",
-      "to": "Improving"
-    },
-    {
-      "sector": "CNXPSE",
-      "from": "Leading",
-      "to": "Improving"
-    },
-    {
-      "sector": "CPSE",
-      "from": "Leading",
-      "to": "Improving"
-    },
-    {
-      "sector": "NIFTY_MS_IT_TELCM",
-      "from": "Leading",
-      "to": "Improving"
-    }
-  ],
+  "rotation_alerts": [],
   "model_portfolio": [
     {
       "sector": "CNXREALTY",
@@ -2099,2381 +2078,2318 @@
       "points": [
         {
           "symbol": "TCS",
-          "rs_vs_sector": 2.82,
-          "momentum": -10.72,
-          "r1m": 4.93
+          "rs_vs_sector": 2.78,
+          "momentum": -7.2,
+          "r1m": 4.89
         },
         {
           "symbol": "INFY",
-          "rs_vs_sector": 1.2,
-          "momentum": -3.32,
-          "r1m": 3.31
+          "rs_vs_sector": -2.81,
+          "momentum": -3.56,
+          "r1m": -0.7
         },
         {
           "symbol": "WIPRO",
-          "rs_vs_sector": -0.29,
-          "momentum": -7.91,
-          "r1m": 1.82
+          "rs_vs_sector": -3.44,
+          "momentum": -9.47,
+          "r1m": -1.33
         },
         {
           "symbol": "HCLTECH",
-          "rs_vs_sector": 0.09,
-          "momentum": -9.72,
-          "r1m": 2.2
+          "rs_vs_sector": -1.72,
+          "momentum": -8.54,
+          "r1m": 0.39
         },
         {
           "symbol": "TECHM",
-          "rs_vs_sector": 5.32,
-          "momentum": -12.51,
-          "r1m": 7.43
+          "rs_vs_sector": 1.13,
+          "momentum": -9.44,
+          "r1m": 3.24
         },
         {
           "symbol": "COFORGE",
-          "rs_vs_sector": 4.92,
-          "momentum": -3.39,
-          "r1m": 7.03
+          "rs_vs_sector": -0.3,
+          "momentum": -1.54,
+          "r1m": 1.81
         },
         {
           "symbol": "MPHASIS",
-          "rs_vs_sector": -6.68,
-          "momentum": -5.84,
-          "r1m": -4.57
+          "rs_vs_sector": -4.39,
+          "momentum": -2.81,
+          "r1m": -2.28
         },
         {
           "symbol": "OFSS",
-          "rs_vs_sector": -5.18,
-          "momentum": 15.67,
-          "r1m": -3.07
+          "rs_vs_sector": -5.06,
+          "momentum": 17.48,
+          "r1m": -2.95
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 2.11
     },
     "CNXAUTO": {
       "points": [
         {
           "symbol": "TMPV",
-          "rs_vs_sector": -12.78,
-          "momentum": 15.51,
-          "r1m": -1.94
+          "rs_vs_sector": -9.16,
+          "momentum": 17.19,
+          "r1m": 1.68
         },
         {
           "symbol": "MARUTI",
-          "rs_vs_sector": 10.64,
-          "momentum": 18.21,
-          "r1m": 21.48
+          "rs_vs_sector": 8.49,
+          "momentum": 17.66,
+          "r1m": 19.33
         },
         {
           "symbol": "M&M",
-          "rs_vs_sector": 10.27,
-          "momentum": 16.0,
-          "r1m": 21.11
+          "rs_vs_sector": 9.64,
+          "momentum": 17.84,
+          "r1m": 20.48
         },
         {
           "symbol": "EICHERMOT",
-          "rs_vs_sector": 0.65,
-          "momentum": 11.86,
-          "r1m": 11.49
+          "rs_vs_sector": 0.93,
+          "momentum": 11.63,
+          "r1m": 11.77
         },
         {
           "symbol": "BOSCHLTD",
-          "rs_vs_sector": 0.8,
-          "momentum": 2.78,
-          "r1m": 11.64
+          "rs_vs_sector": 3.14,
+          "momentum": 3.37,
+          "r1m": 13.98
         },
         {
           "symbol": "HEROMOTOCO",
-          "rs_vs_sector": 1.44,
-          "momentum": 9.0,
-          "r1m": 12.28
+          "rs_vs_sector": -5.36,
+          "momentum": 8.16,
+          "r1m": 5.48
         },
         {
           "symbol": "ASHOKLEY",
-          "rs_vs_sector": -5.86,
-          "momentum": 19.17,
-          "r1m": 4.98
+          "rs_vs_sector": -8.58,
+          "momentum": 18.0,
+          "r1m": 2.26
         },
         {
           "symbol": "UNOMINDA",
-          "rs_vs_sector": 17.19,
-          "momentum": 19.26,
-          "r1m": 28.03
+          "rs_vs_sector": 16.14,
+          "momentum": 19.25,
+          "r1m": 26.98
         },
         {
           "symbol": "BHARATFORG",
-          "rs_vs_sector": -7.1,
-          "momentum": 14.36,
-          "r1m": 3.74
+          "rs_vs_sector": -5.04,
+          "momentum": 16.49,
+          "r1m": 5.8
         },
         {
           "symbol": "TIINDIA",
-          "rs_vs_sector": -2.96,
-          "momentum": 26.05,
-          "r1m": 7.88
+          "rs_vs_sector": -2.59,
+          "momentum": 27.44,
+          "r1m": 8.25
         },
         {
           "symbol": "SONACOMS",
-          "rs_vs_sector": -5.65,
-          "momentum": -7.01,
-          "r1m": 5.19
+          "rs_vs_sector": -5.0,
+          "momentum": -9.8,
+          "r1m": 5.84
         },
         {
           "symbol": "EXIDEIND",
-          "rs_vs_sector": 3.29,
-          "momentum": 24.28,
-          "r1m": 14.13
+          "rs_vs_sector": 5.26,
+          "momentum": 28.49,
+          "r1m": 16.1
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 10.84
     },
     "CNXFINANCE": {
       "points": [
         {
           "symbol": "HDFCBANK",
-          "rs_vs_sector": 11.31,
-          "momentum": 4.98,
-          "r1m": 27.95
+          "rs_vs_sector": 8.66,
+          "momentum": 4.79,
+          "r1m": 25.3
         },
         {
           "symbol": "ICICIBANK",
-          "rs_vs_sector": 4.89,
-          "momentum": 4.75,
-          "r1m": 21.53
+          "rs_vs_sector": 1.1,
+          "momentum": 2.05,
+          "r1m": 17.74
         },
         {
           "symbol": "AXISBANK",
-          "rs_vs_sector": -3.09,
-          "momentum": 2.8,
-          "r1m": 13.55
+          "rs_vs_sector": -0.75,
+          "momentum": 4.4,
+          "r1m": 15.89
         },
         {
           "symbol": "SBIN",
-          "rs_vs_sector": 3.18,
-          "momentum": 8.16,
-          "r1m": 19.82
+          "rs_vs_sector": 1.43,
+          "momentum": 9.65,
+          "r1m": 18.07
         },
         {
           "symbol": "BAJFINANCE",
-          "rs_vs_sector": 0.25,
-          "momentum": 15.56,
-          "r1m": 16.89
+          "rs_vs_sector": -1.0,
+          "momentum": 15.08,
+          "r1m": 15.64
         },
         {
           "symbol": "KOTAKBANK",
-          "rs_vs_sector": -5.19,
-          "momentum": -9.14,
-          "r1m": 11.45
+          "rs_vs_sector": -4.05,
+          "momentum": -10.07,
+          "r1m": 12.59
         },
         {
           "symbol": "BAJAJFINSV",
-          "rs_vs_sector": -3.68,
-          "momentum": 19.27,
-          "r1m": 12.96
+          "rs_vs_sector": -6.36,
+          "momentum": 18.42,
+          "r1m": 10.28
         },
         {
           "symbol": "SBILIFE",
-          "rs_vs_sector": -2.41,
-          "momentum": 7.81,
-          "r1m": 14.23
+          "rs_vs_sector": -2.99,
+          "momentum": 6.61,
+          "r1m": 13.65
         },
         {
           "symbol": "JIOFIN",
-          "rs_vs_sector": -8.16,
-          "momentum": 14.17,
-          "r1m": 8.48
+          "rs_vs_sector": -7.42,
+          "momentum": 15.53,
+          "r1m": 9.22
         },
         {
           "symbol": "SHRIRAMFIN",
-          "rs_vs_sector": -4.95,
-          "momentum": 26.37,
-          "r1m": 11.69
+          "rs_vs_sector": -4.8,
+          "momentum": 27.14,
+          "r1m": 11.84
         },
         {
           "symbol": "HDFCLIFE",
-          "rs_vs_sector": -0.67,
-          "momentum": 6.56,
-          "r1m": 15.97
+          "rs_vs_sector": -3.81,
+          "momentum": 4.76,
+          "r1m": 12.83
         },
         {
           "symbol": "MUTHOOTFIN",
-          "rs_vs_sector": -15.08,
-          "momentum": 19.36,
-          "r1m": 1.56
+          "rs_vs_sector": -12.22,
+          "momentum": 23.05,
+          "r1m": 4.42
         },
         {
           "symbol": "CHOLAFIN",
-          "rs_vs_sector": -4.18,
-          "momentum": 16.26,
-          "r1m": 12.46
+          "rs_vs_sector": -3.03,
+          "momentum": 16.89,
+          "r1m": 13.61
         },
         {
           "symbol": "PFC",
-          "rs_vs_sector": -10.79,
-          "momentum": 10.49,
-          "r1m": 5.85
+          "rs_vs_sector": -11.25,
+          "momentum": 11.5,
+          "r1m": 5.39
         },
         {
           "symbol": "BSE",
-          "rs_vs_sector": -0.92,
-          "momentum": -6.05,
-          "r1m": 15.72
+          "rs_vs_sector": -0.41,
+          "momentum": -3.59,
+          "r1m": 16.23
         },
         {
           "symbol": "ICICIGI",
-          "rs_vs_sector": -5.81,
-          "momentum": 1.06,
-          "r1m": 10.83
+          "rs_vs_sector": -7.18,
+          "momentum": -1.32,
+          "r1m": 9.46
         },
         {
           "symbol": "ICICIPRULI",
-          "rs_vs_sector": 2.89,
-          "momentum": 22.98,
-          "r1m": 19.53
+          "rs_vs_sector": 3.41,
+          "momentum": 22.78,
+          "r1m": 20.05
         },
         {
           "symbol": "RECLTD",
-          "rs_vs_sector": -13.65,
-          "momentum": 7.94,
-          "r1m": 2.99
+          "rs_vs_sector": -11.56,
+          "momentum": 10.35,
+          "r1m": 5.08
         },
         {
           "symbol": "SBICARD",
-          "rs_vs_sector": -10.61,
-          "momentum": 17.26,
-          "r1m": 6.03
+          "rs_vs_sector": -7.26,
+          "momentum": 19.8,
+          "r1m": 9.38
         },
         {
           "symbol": "LICHSGFIN",
-          "rs_vs_sector": -1.28,
-          "momentum": 4.63,
-          "r1m": 15.36
+          "rs_vs_sector": 7.05,
+          "momentum": 9.55,
+          "r1m": 23.69
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 16.64
     },
     "BANKNIFTY": {
       "points": [
         {
           "symbol": "HDFCBANK",
-          "rs_vs_sector": 10.61,
-          "momentum": 4.98,
-          "r1m": 27.95
+          "rs_vs_sector": 7.96,
+          "momentum": 4.79,
+          "r1m": 25.3
         },
         {
           "symbol": "ICICIBANK",
-          "rs_vs_sector": 4.19,
-          "momentum": 4.75,
-          "r1m": 21.53
+          "rs_vs_sector": 0.4,
+          "momentum": 2.05,
+          "r1m": 17.74
         },
         {
           "symbol": "AXISBANK",
-          "rs_vs_sector": -3.79,
-          "momentum": 2.8,
-          "r1m": 13.55
+          "rs_vs_sector": -1.45,
+          "momentum": 4.4,
+          "r1m": 15.89
         },
         {
           "symbol": "PNB",
-          "rs_vs_sector": 3.32,
-          "momentum": -8.89,
-          "r1m": 20.66
+          "rs_vs_sector": 4.87,
+          "momentum": -7.89,
+          "r1m": 22.21
         },
         {
           "symbol": "KOTAKBANK",
-          "rs_vs_sector": -5.89,
-          "momentum": -9.14,
-          "r1m": 11.45
+          "rs_vs_sector": -4.75,
+          "momentum": -10.07,
+          "r1m": 12.59
         },
         {
           "symbol": "SBIN",
-          "rs_vs_sector": 2.48,
-          "momentum": 8.16,
-          "r1m": 19.82
+          "rs_vs_sector": 0.73,
+          "momentum": 9.65,
+          "r1m": 18.07
         },
         {
           "symbol": "IDFCFIRSTB",
-          "rs_vs_sector": 3.91,
-          "momentum": 15.08,
-          "r1m": 21.25
+          "rs_vs_sector": 4.76,
+          "momentum": 16.34,
+          "r1m": 22.1
         },
         {
           "symbol": "AUBANK",
-          "rs_vs_sector": -1.3,
-          "momentum": 22.37,
-          "r1m": 16.04
+          "rs_vs_sector": -3.74,
+          "momentum": 22.48,
+          "r1m": 13.6
         },
         {
           "symbol": "INDUSINDBK",
-          "rs_vs_sector": -7.89,
-          "momentum": 14.72,
-          "r1m": 9.45
+          "rs_vs_sector": -2.66,
+          "momentum": 17.99,
+          "r1m": 14.68
         },
         {
           "symbol": "CANBK",
-          "rs_vs_sector": -5.49,
-          "momentum": 7.28,
-          "r1m": 11.85
+          "rs_vs_sector": -5.05,
+          "momentum": 9.45,
+          "r1m": 12.29
         },
         {
           "symbol": "BANKBARODA",
-          "rs_vs_sector": -0.06,
-          "momentum": -0.15,
-          "r1m": 17.28
+          "rs_vs_sector": -1.04,
+          "momentum": 1.58,
+          "r1m": 16.3
         },
         {
           "symbol": "FEDERALBNK",
-          "rs_vs_sector": -8.76,
-          "momentum": -0.93,
-          "r1m": 8.58
+          "rs_vs_sector": -10.48,
+          "momentum": 1.41,
+          "r1m": 6.86
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 17.34
     },
     "CNXMETAL": {
       "points": [
         {
           "symbol": "HINDZINC",
-          "rs_vs_sector": 3.83,
-          "momentum": 16.1,
-          "r1m": 4.94
+          "rs_vs_sector": 6.46,
+          "momentum": 20.09,
+          "r1m": 7.57
         },
         {
           "symbol": "VEDL",
-          "rs_vs_sector": 2.57,
-          "momentum": 17.14,
-          "r1m": 3.68
+          "rs_vs_sector": 1.25,
+          "momentum": 17.79,
+          "r1m": 2.36
         },
         {
           "symbol": "ADANIENT",
-          "rs_vs_sector": 0.09,
-          "momentum": 17.92,
-          "r1m": 1.2
+          "rs_vs_sector": 0.39,
+          "momentum": 18.87,
+          "r1m": 1.5
         },
         {
           "symbol": "HINDALCO",
-          "rs_vs_sector": 3.52,
-          "momentum": 14.07,
-          "r1m": 4.63
+          "rs_vs_sector": 1.78,
+          "momentum": 15.14,
+          "r1m": 2.89
         },
         {
           "symbol": "TATASTEEL",
-          "rs_vs_sector": -3.3,
-          "momentum": 9.08,
-          "r1m": -2.19
+          "rs_vs_sector": -3.84,
+          "momentum": 9.86,
+          "r1m": -2.73
         },
         {
           "symbol": "JINDALSTEL",
-          "rs_vs_sector": 6.91,
-          "momentum": 10.16,
-          "r1m": 8.02
+          "rs_vs_sector": 6.67,
+          "momentum": 10.78,
+          "r1m": 7.78
         },
         {
           "symbol": "NMDC",
-          "rs_vs_sector": 1.91,
-          "momentum": 21.85,
-          "r1m": 3.02
+          "rs_vs_sector": 0.39,
+          "momentum": 22.72,
+          "r1m": 1.5
         },
         {
           "symbol": "SAIL",
-          "rs_vs_sector": -0.33,
-          "momentum": 16.71,
-          "r1m": 0.78
+          "rs_vs_sector": -1.39,
+          "momentum": 19.44,
+          "r1m": -0.28
         },
         {
           "symbol": "APLAPOLLO",
-          "rs_vs_sector": -28.04,
-          "momentum": -0.23,
-          "r1m": -26.93
+          "rs_vs_sector": -27.79,
+          "momentum": 3.25,
+          "r1m": -26.68
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 1.11
     },
     "CNXPHARMA": {
       "points": [
         {
           "symbol": "SUNPHARMA",
-          "rs_vs_sector": 2.73,
-          "momentum": 8.91,
-          "r1m": 11.87
+          "rs_vs_sector": -1.51,
+          "momentum": 7.97,
+          "r1m": 7.63
         },
         {
           "symbol": "DIVISLAB",
-          "rs_vs_sector": 16.67,
-          "momentum": -8.39,
-          "r1m": 25.81
+          "rs_vs_sector": 14.93,
+          "momentum": -7.26,
+          "r1m": 24.07
         },
         {
           "symbol": "CIPLA",
-          "rs_vs_sector": -1.98,
-          "momentum": 4.67,
-          "r1m": 7.16
+          "rs_vs_sector": -3.58,
+          "momentum": 3.3,
+          "r1m": 5.56
         },
         {
           "symbol": "TORNTPHARM",
-          "rs_vs_sector": 3.89,
-          "momentum": 9.48,
-          "r1m": 13.03
+          "rs_vs_sector": 0.76,
+          "momentum": 9.5,
+          "r1m": 9.9
         },
         {
           "symbol": "DRREDDY",
-          "rs_vs_sector": -7.51,
-          "momentum": -14.5,
-          "r1m": 1.63
+          "rs_vs_sector": -7.19,
+          "momentum": -15.05,
+          "r1m": 1.95
         },
         {
           "symbol": "LUPIN",
-          "rs_vs_sector": -3.05,
-          "momentum": 8.27,
-          "r1m": 6.09
+          "rs_vs_sector": -2.11,
+          "momentum": 7.91,
+          "r1m": 7.03
         },
         {
           "symbol": "ZYDUSLIFE",
-          "rs_vs_sector": -9.73,
-          "momentum": 0.4,
-          "r1m": -0.59
+          "rs_vs_sector": -13.16,
+          "momentum": -4.39,
+          "r1m": -4.02
         },
         {
           "symbol": "AUROPHARMA",
-          "rs_vs_sector": 2.79,
-          "momentum": -1.57,
-          "r1m": 11.93
+          "rs_vs_sector": 1.01,
+          "momentum": -2.42,
+          "r1m": 10.15
         },
         {
           "symbol": "ALKEM",
-          "rs_vs_sector": -4.62,
-          "momentum": 4.74,
-          "r1m": 4.52
+          "rs_vs_sector": -7.84,
+          "momentum": 4.57,
+          "r1m": 1.3
         },
         {
           "symbol": "MANKIND",
-          "rs_vs_sector": 1.42,
-          "momentum": -2.37,
-          "r1m": 10.56
+          "rs_vs_sector": 1.13,
+          "momentum": -5.09,
+          "r1m": 10.27
         },
         {
           "symbol": "LAURUSLABS",
-          "rs_vs_sector": 5.55,
-          "momentum": -18.7,
-          "r1m": 14.69
+          "rs_vs_sector": -4.41,
+          "momentum": -25.23,
+          "r1m": 4.73
         },
         {
           "symbol": "GLENMARK",
-          "rs_vs_sector": 9.67,
-          "momentum": 5.84,
-          "r1m": 18.81
+          "rs_vs_sector": 17.67,
+          "momentum": 10.91,
+          "r1m": 26.81
         },
         {
           "symbol": "BIOCON",
-          "rs_vs_sector": -5.36,
-          "momentum": 16.5,
-          "r1m": 3.78
+          "rs_vs_sector": -3.34,
+          "momentum": 15.26,
+          "r1m": 5.8
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 9.14
     },
     "CNXFMCG": {
       "points": [
         {
           "symbol": "VBL",
-          "rs_vs_sector": -7.7,
-          "momentum": 1.0,
-          "r1m": 6.1
+          "rs_vs_sector": -3.57,
+          "momentum": 5.86,
+          "r1m": 10.23
         },
         {
           "symbol": "GODREJCP",
-          "rs_vs_sector": -4.3,
-          "momentum": 10.2,
-          "r1m": 9.5
+          "rs_vs_sector": 0.43,
+          "momentum": 12.11,
+          "r1m": 14.23
         },
         {
           "symbol": "COLPAL",
-          "rs_vs_sector": -2.17,
-          "momentum": 13.02,
-          "r1m": 11.63
+          "rs_vs_sector": -0.93,
+          "momentum": 14.23,
+          "r1m": 12.87
         },
         {
           "symbol": "BRITANNIA",
-          "rs_vs_sector": -6.5,
-          "momentum": 13.02,
-          "r1m": 7.3
+          "rs_vs_sector": -5.88,
+          "momentum": 13.59,
+          "r1m": 7.92
         },
         {
           "symbol": "DABUR",
-          "rs_vs_sector": -4.12,
-          "momentum": 4.6,
-          "r1m": 9.68
+          "rs_vs_sector": 0.4,
+          "momentum": 6.04,
+          "r1m": 14.2
         },
         {
           "symbol": "HINDUNILVR",
-          "rs_vs_sector": 1.73,
-          "momentum": 8.68,
-          "r1m": 15.53
+          "rs_vs_sector": 2.9,
+          "momentum": 8.46,
+          "r1m": 16.7
         },
         {
           "symbol": "ITC",
-          "rs_vs_sector": 3.39,
-          "momentum": 1.74,
-          "r1m": 17.19
+          "rs_vs_sector": 2.26,
+          "momentum": 0.18,
+          "r1m": 16.06
         },
         {
           "symbol": "MARICO",
-          "rs_vs_sector": 0.25,
-          "momentum": 4.19,
-          "r1m": 14.05
+          "rs_vs_sector": 4.04,
+          "momentum": 4.21,
+          "r1m": 17.84
         },
         {
           "symbol": "NESTLEIND",
-          "rs_vs_sector": -2.43,
-          "momentum": 20.07,
-          "r1m": 11.37
+          "rs_vs_sector": -2.18,
+          "momentum": 22.07,
+          "r1m": 11.62
         },
         {
           "symbol": "PATANJALI",
-          "rs_vs_sector": -9.92,
-          "momentum": -9.11,
-          "r1m": 3.88
+          "rs_vs_sector": -4.19,
+          "momentum": -5.16,
+          "r1m": 9.61
         },
         {
           "symbol": "UNITDSPR",
-          "rs_vs_sector": 0.59,
-          "momentum": 17.48,
-          "r1m": 14.39
+          "rs_vs_sector": -3.96,
+          "momentum": 12.82,
+          "r1m": 9.84
         },
         {
           "symbol": "TATACONSUM",
-          "rs_vs_sector": -4.87,
-          "momentum": 2.19,
-          "r1m": 8.93
+          "rs_vs_sector": -3.32,
+          "momentum": 1.57,
+          "r1m": 10.48
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 13.8
     },
     "CNXENERGY": {
       "points": [
         {
           "symbol": "NTPC",
-          "rs_vs_sector": 0.85,
-          "momentum": 6.66,
-          "r1m": 8.0
+          "rs_vs_sector": -3.64,
+          "momentum": 4.33,
+          "r1m": 3.51
         },
         {
           "symbol": "RELIANCE",
-          "rs_vs_sector": 11.35,
-          "momentum": 10.61,
-          "r1m": 18.5
+          "rs_vs_sector": 10.38,
+          "momentum": 11.15,
+          "r1m": 17.53
         },
         {
           "symbol": "ONGC",
-          "rs_vs_sector": -8.21,
-          "momentum": 2.65,
-          "r1m": -1.06
+          "rs_vs_sector": -8.13,
+          "momentum": 2.93,
+          "r1m": -0.98
         },
         {
           "symbol": "POWERGRID",
-          "rs_vs_sector": 0.45,
-          "momentum": 1.99,
-          "r1m": 7.6
+          "rs_vs_sector": -4.68,
+          "momentum": 0.4,
+          "r1m": 2.47
         },
         {
           "symbol": "COALINDIA",
-          "rs_vs_sector": -7.7,
-          "momentum": 1.71,
-          "r1m": -0.55
+          "rs_vs_sector": -5.92,
+          "momentum": 3.03,
+          "r1m": 1.23
         },
         {
           "symbol": "IOC",
-          "rs_vs_sector": 2.44,
-          "momentum": 5.71,
-          "r1m": 9.59
+          "rs_vs_sector": 3.18,
+          "momentum": 5.6,
+          "r1m": 10.33
         },
         {
           "symbol": "ADANIGREEN",
-          "rs_vs_sector": -9.61,
-          "momentum": 1.58,
-          "r1m": -2.46
+          "rs_vs_sector": -13.59,
+          "momentum": 0.88,
+          "r1m": -6.44
         },
         {
           "symbol": "BPCL",
-          "rs_vs_sector": 0.56,
-          "momentum": 9.75,
-          "r1m": 7.71
+          "rs_vs_sector": -0.94,
+          "momentum": 11.43,
+          "r1m": 6.21
         },
         {
           "symbol": "GAIL",
-          "rs_vs_sector": 8.26,
-          "momentum": 4.86,
-          "r1m": 15.41
+          "rs_vs_sector": 6.55,
+          "momentum": 2.12,
+          "r1m": 13.7
         },
         {
           "symbol": "TATAPOWER",
-          "rs_vs_sector": -13.39,
-          "momentum": 1.98,
-          "r1m": -6.24
+          "rs_vs_sector": -11.48,
+          "momentum": 1.85,
+          "r1m": -4.33
         },
         {
           "symbol": "SIEMENS",
-          "rs_vs_sector": 3.66,
-          "momentum": 19.72,
-          "r1m": 10.81
+          "rs_vs_sector": 5.13,
+          "momentum": 21.58,
+          "r1m": 12.28
         },
         {
           "symbol": "ABB",
-          "rs_vs_sector": 4.84,
-          "momentum": 14.35,
-          "r1m": 11.99
+          "rs_vs_sector": 7.31,
+          "momentum": 16.71,
+          "r1m": 14.46
         },
         {
           "symbol": "CGPOWER",
-          "rs_vs_sector": -8.93,
-          "momentum": 7.45,
-          "r1m": -1.78
+          "rs_vs_sector": -5.43,
+          "momentum": 9.73,
+          "r1m": 1.72
         },
         {
           "symbol": "BHEL",
-          "rs_vs_sector": 0.95,
-          "momentum": 7.97,
-          "r1m": 8.1
+          "rs_vs_sector": 8.01,
+          "momentum": 11.56,
+          "r1m": 15.16
         },
         {
           "symbol": "JSWENERGY",
-          "rs_vs_sector": -13.39,
-          "momentum": 5.55,
-          "r1m": -6.24
+          "rs_vs_sector": -6.17,
+          "momentum": 6.59,
+          "r1m": 0.98
         },
         {
           "symbol": "SUZLON",
-          "rs_vs_sector": -7.53,
-          "momentum": 21.32,
-          "r1m": -0.38
+          "rs_vs_sector": 0.76,
+          "momentum": 29.73,
+          "r1m": 7.91
         },
         {
           "symbol": "INOXWIND",
-          "rs_vs_sector": -16.33,
-          "momentum": 16.17,
-          "r1m": -9.18
+          "rs_vs_sector": -9.36,
+          "momentum": 22.6,
+          "r1m": -2.21
         },
         {
           "symbol": "PETRONET",
-          "rs_vs_sector": 8.71,
-          "momentum": 0.72,
-          "r1m": 15.86
+          "rs_vs_sector": 7.67,
+          "momentum": 0.98,
+          "r1m": 14.82
         },
         {
           "symbol": "OIL",
-          "rs_vs_sector": -8.34,
-          "momentum": 3.23,
-          "r1m": -1.19
+          "rs_vs_sector": -9.88,
+          "momentum": 5.81,
+          "r1m": -2.73
         },
         {
           "symbol": "NHPC",
-          "rs_vs_sector": -4.21,
-          "momentum": -0.87,
-          "r1m": 2.94
+          "rs_vs_sector": -4.18,
+          "momentum": -4.02,
+          "r1m": 2.97
         },
         {
           "symbol": "HINDPETRO",
-          "rs_vs_sector": 5.62,
-          "momentum": 8.73,
-          "r1m": 12.77
+          "rs_vs_sector": 5.58,
+          "momentum": 7.26,
+          "r1m": 12.73
         },
         {
           "symbol": "ADANIENSOL",
-          "rs_vs_sector": -9.79,
-          "momentum": 15.18,
-          "r1m": -2.64
+          "rs_vs_sector": -7.82,
+          "momentum": 14.56,
+          "r1m": -0.67
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 7.15
     },
     "CNXREALTY": {
       "points": [
         {
           "symbol": "DLF",
-          "rs_vs_sector": -2.35,
-          "momentum": -3.14,
-          "r1m": 16.66
+          "rs_vs_sector": -2.61,
+          "momentum": -2.01,
+          "r1m": 16.4
         },
         {
           "symbol": "LODHA",
-          "rs_vs_sector": 4.51,
-          "momentum": 19.87,
-          "r1m": 23.52
+          "rs_vs_sector": 3.55,
+          "momentum": 22.8,
+          "r1m": 22.56
         },
         {
           "symbol": "GODREJPROP",
-          "rs_vs_sector": 1.57,
-          "momentum": 27.35,
-          "r1m": 20.58
+          "rs_vs_sector": 4.08,
+          "momentum": 27.97,
+          "r1m": 23.09
         },
         {
           "symbol": "OBEROIRLTY",
-          "rs_vs_sector": 2.08,
-          "momentum": 15.06,
-          "r1m": 21.09
+          "rs_vs_sector": -0.15,
+          "momentum": 14.21,
+          "r1m": 18.86
         },
         {
           "symbol": "PHOENIXLTD",
-          "rs_vs_sector": -0.65,
-          "momentum": -4.25,
-          "r1m": 18.36
+          "rs_vs_sector": -4.19,
+          "momentum": -2.41,
+          "r1m": 14.82
         },
         {
           "symbol": "PRESTIGE",
-          "rs_vs_sector": 12.46,
-          "momentum": 14.9,
-          "r1m": 31.47
+          "rs_vs_sector": 5.79,
+          "momentum": 10.59,
+          "r1m": 24.8
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 19.01
     },
     "NIFTY_HEALTHCARE": {
       "points": [
         {
           "symbol": "FORTIS",
-          "rs_vs_sector": 1.69,
-          "momentum": 19.51,
-          "r1m": 11.14
+          "rs_vs_sector": -2.02,
+          "momentum": 18.39,
+          "r1m": 7.43
         },
         {
           "symbol": "MAXHEALTH",
-          "rs_vs_sector": 15.15,
-          "momentum": 19.5,
-          "r1m": 24.6
+          "rs_vs_sector": 10.88,
+          "momentum": 18.29,
+          "r1m": 20.33
         },
         {
           "symbol": "APOLLOHOSP",
-          "rs_vs_sector": 1.45,
-          "momentum": 7.56,
-          "r1m": 10.9
+          "rs_vs_sector": -1.61,
+          "momentum": 4.77,
+          "r1m": 7.84
         },
         {
           "symbol": "SUNPHARMA",
-          "rs_vs_sector": 2.42,
-          "momentum": 8.91,
-          "r1m": 11.87
+          "rs_vs_sector": -1.82,
+          "momentum": 7.97,
+          "r1m": 7.63
         },
         {
           "symbol": "ZYDUSLIFE",
-          "rs_vs_sector": -10.04,
-          "momentum": 0.4,
-          "r1m": -0.59
+          "rs_vs_sector": -13.47,
+          "momentum": -4.39,
+          "r1m": -4.02
         },
         {
           "symbol": "LAURUSLABS",
-          "rs_vs_sector": 5.24,
-          "momentum": -18.7,
-          "r1m": 14.69
+          "rs_vs_sector": -4.72,
+          "momentum": -25.23,
+          "r1m": 4.73
         },
         {
           "symbol": "DRREDDY",
-          "rs_vs_sector": -7.82,
-          "momentum": -14.5,
-          "r1m": 1.63
+          "rs_vs_sector": -7.5,
+          "momentum": -15.05,
+          "r1m": 1.95
         },
         {
           "symbol": "DIVISLAB",
-          "rs_vs_sector": 16.36,
-          "momentum": -8.39,
-          "r1m": 25.81
+          "rs_vs_sector": 14.62,
+          "momentum": -7.26,
+          "r1m": 24.07
         },
         {
           "symbol": "CIPLA",
-          "rs_vs_sector": -2.29,
-          "momentum": 4.67,
-          "r1m": 7.16
+          "rs_vs_sector": -3.89,
+          "momentum": 3.3,
+          "r1m": 5.56
         },
         {
           "symbol": "ALKEM",
-          "rs_vs_sector": -4.93,
-          "momentum": 4.74,
-          "r1m": 4.52
+          "rs_vs_sector": -8.15,
+          "momentum": 4.57,
+          "r1m": 1.3
         },
         {
           "symbol": "TORNTPHARM",
-          "rs_vs_sector": 3.58,
-          "momentum": 9.48,
-          "r1m": 13.03
+          "rs_vs_sector": 0.45,
+          "momentum": 9.5,
+          "r1m": 9.9
         },
         {
           "symbol": "AUROPHARMA",
-          "rs_vs_sector": 2.48,
-          "momentum": -1.57,
-          "r1m": 11.93
+          "rs_vs_sector": 0.7,
+          "momentum": -2.42,
+          "r1m": 10.15
         },
         {
           "symbol": "GLENMARK",
-          "rs_vs_sector": 9.36,
-          "momentum": 5.84,
-          "r1m": 18.81
+          "rs_vs_sector": 17.36,
+          "momentum": 10.91,
+          "r1m": 26.81
         },
         {
           "symbol": "MANKIND",
-          "rs_vs_sector": 1.11,
-          "momentum": -2.37,
-          "r1m": 10.56
+          "rs_vs_sector": 0.82,
+          "momentum": -5.09,
+          "r1m": 10.27
         },
         {
           "symbol": "BIOCON",
-          "rs_vs_sector": -5.67,
-          "momentum": 16.5,
-          "r1m": 3.78
+          "rs_vs_sector": -3.65,
+          "momentum": 15.26,
+          "r1m": 5.8
         },
         {
           "symbol": "LUPIN",
-          "rs_vs_sector": -3.36,
-          "momentum": 8.27,
-          "r1m": 6.09
+          "rs_vs_sector": -2.42,
+          "momentum": 7.91,
+          "r1m": 7.03
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 9.45
     },
     "NIFTY_IND_DEFENCE": {
       "points": [
         {
           "symbol": "SOLARINDS",
-          "rs_vs_sector": -7.6,
-          "momentum": 5.78,
-          "r1m": 3.45
+          "rs_vs_sector": -3.26,
+          "momentum": 8.45,
+          "r1m": 7.79
         },
         {
           "symbol": "BDL",
-          "rs_vs_sector": -0.31,
-          "momentum": 27.72,
-          "r1m": 10.74
+          "rs_vs_sector": 5.58,
+          "momentum": 29.65,
+          "r1m": 16.63
         },
         {
           "symbol": "BEL",
-          "rs_vs_sector": -0.06,
-          "momentum": 11.08,
-          "r1m": 10.99
+          "rs_vs_sector": 2.37,
+          "momentum": 11.56,
+          "r1m": 13.42
         },
         {
           "symbol": "HAL",
-          "rs_vs_sector": -2.75,
-          "momentum": 0.64,
-          "r1m": 8.3
+          "rs_vs_sector": 0.41,
+          "momentum": 0.17,
+          "r1m": 11.46
         },
         {
           "symbol": "MAZDOCK",
-          "rs_vs_sector": -1.56,
-          "momentum": 34.92,
-          "r1m": 9.49
+          "rs_vs_sector": 2.7,
+          "momentum": 37.83,
+          "r1m": 13.75
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 11.05
     },
     "NIFTY_CAPITAL_MKT": {
       "points": [
         {
           "symbol": "NUVAMA",
-          "rs_vs_sector": -16.21,
-          "momentum": 0.01,
-          "r1m": 1.65
+          "rs_vs_sector": -11.81,
+          "momentum": 4.06,
+          "r1m": 6.05
         },
         {
           "symbol": "MCX",
-          "rs_vs_sector": 9.06,
-          "momentum": 1.63,
-          "r1m": 26.92
+          "rs_vs_sector": 7.27,
+          "momentum": 5.38,
+          "r1m": 25.13
         },
         {
           "symbol": "ANGELONE",
-          "rs_vs_sector": 13.42,
-          "momentum": 1.0,
-          "r1m": 31.28
+          "rs_vs_sector": 18.56,
+          "momentum": 5.45,
+          "r1m": 36.42
         },
         {
           "symbol": "BSE",
-          "rs_vs_sector": -2.14,
-          "momentum": -6.05,
-          "r1m": 15.72
+          "rs_vs_sector": -1.63,
+          "momentum": -3.59,
+          "r1m": 16.23
         },
         {
           "symbol": "CAMS",
-          "rs_vs_sector": -12.34,
-          "momentum": 6.26,
-          "r1m": 5.52
+          "rs_vs_sector": -5.64,
+          "momentum": 15.96,
+          "r1m": 12.22
         },
         {
           "symbol": "CDSL",
-          "rs_vs_sector": -2.57,
-          "momentum": 10.53,
-          "r1m": 15.29
+          "rs_vs_sector": -2.06,
+          "momentum": 12.41,
+          "r1m": 15.8
         },
         {
           "symbol": "HDFCAMC",
-          "rs_vs_sector": -5.96,
-          "momentum": 11.23,
-          "r1m": 11.9
+          "rs_vs_sector": -3.51,
+          "momentum": 11.55,
+          "r1m": 14.35
         },
         {
           "symbol": "360ONE",
-          "rs_vs_sector": 4.37,
-          "momentum": 18.41,
-          "r1m": 22.23
+          "rs_vs_sector": 6.3,
+          "momentum": 22.24,
+          "r1m": 24.16
         },
         {
           "symbol": "KFINTECH",
-          "rs_vs_sector": -3.88,
-          "momentum": 11.58,
-          "r1m": 13.98
+          "rs_vs_sector": -3.44,
+          "momentum": 11.93,
+          "r1m": 14.42
         },
         {
           "symbol": "IEX",
-          "rs_vs_sector": -14.09,
-          "momentum": 14.16,
-          "r1m": 3.77
+          "rs_vs_sector": -8.17,
+          "momentum": 18.82,
+          "r1m": 9.69
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 17.86
     },
     "NIFTY_TOP_10_EW": {
       "points": [
         {
           "symbol": "RELIANCE",
-          "rs_vs_sector": 5.09,
-          "momentum": 10.61,
-          "r1m": 18.5
+          "rs_vs_sector": 4.12,
+          "momentum": 11.15,
+          "r1m": 17.53
         },
         {
           "symbol": "KOTAKBANK",
-          "rs_vs_sector": -1.96,
-          "momentum": -9.14,
-          "r1m": 11.45
+          "rs_vs_sector": -0.82,
+          "momentum": -10.07,
+          "r1m": 12.59
         },
         {
           "symbol": "BHARTIARTL",
-          "rs_vs_sector": -4.58,
-          "momentum": -5.44,
-          "r1m": 8.83
+          "rs_vs_sector": -7.14,
+          "momentum": -5.15,
+          "r1m": 6.27
         },
         {
           "symbol": "HDFCBANK",
-          "rs_vs_sector": 14.54,
-          "momentum": 4.98,
-          "r1m": 27.95
+          "rs_vs_sector": 11.89,
+          "momentum": 4.79,
+          "r1m": 25.3
         },
         {
           "symbol": "INFY",
-          "rs_vs_sector": -10.1,
-          "momentum": -3.32,
-          "r1m": 3.31
+          "rs_vs_sector": -14.11,
+          "momentum": -3.56,
+          "r1m": -0.7
         },
         {
           "symbol": "LT",
-          "rs_vs_sector": -3.95,
-          "momentum": 5.16,
-          "r1m": 9.46
+          "rs_vs_sector": -6.68,
+          "momentum": 4.59,
+          "r1m": 6.73
         },
         {
           "symbol": "ITC",
-          "rs_vs_sector": 3.78,
-          "momentum": 1.74,
-          "r1m": 17.19
+          "rs_vs_sector": 2.65,
+          "momentum": 0.18,
+          "r1m": 16.06
         },
         {
           "symbol": "TCS",
-          "rs_vs_sector": -8.48,
-          "momentum": -10.72,
-          "r1m": 4.93
+          "rs_vs_sector": -8.52,
+          "momentum": -7.2,
+          "r1m": 4.89
         },
         {
           "symbol": "ICICIBANK",
-          "rs_vs_sector": 8.12,
-          "momentum": 4.75,
-          "r1m": 21.53
+          "rs_vs_sector": 4.33,
+          "momentum": 2.05,
+          "r1m": 17.74
         },
         {
           "symbol": "AXISBANK",
-          "rs_vs_sector": 0.14,
-          "momentum": 2.8,
-          "r1m": 13.55
+          "rs_vs_sector": 2.48,
+          "momentum": 4.4,
+          "r1m": 15.89
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 13.41
     },
     "NIFTY_NEW_CONSUMP": {
       "points": [
         {
           "symbol": "360ONE",
-          "rs_vs_sector": 10.73,
-          "momentum": 18.41,
-          "r1m": 22.23
+          "rs_vs_sector": 12.66,
+          "momentum": 22.24,
+          "r1m": 24.16
         },
         {
           "symbol": "AMBER",
-          "rs_vs_sector": -2.27,
-          "momentum": 20.8,
-          "r1m": 9.23
+          "rs_vs_sector": 4.55,
+          "momentum": 27.37,
+          "r1m": 16.05
         },
         {
           "symbol": "ANGELONE",
-          "rs_vs_sector": 19.78,
-          "momentum": 1.0,
-          "r1m": 31.28
+          "rs_vs_sector": 24.92,
+          "momentum": 5.45,
+          "r1m": 36.42
         },
         {
           "symbol": "BAJAJ_AUTO",
-          "rs_vs_sector": -9.89,
-          "momentum": 11.59,
-          "r1m": 1.61
+          "rs_vs_sector": -12.62,
+          "momentum": 12.95,
+          "r1m": -1.12
         },
         {
           "symbol": "BHARTIARTL",
-          "rs_vs_sector": -2.67,
-          "momentum": -5.44,
-          "r1m": 8.83
+          "rs_vs_sector": -5.23,
+          "momentum": -5.15,
+          "r1m": 6.27
         },
         {
           "symbol": "BLUESTARCO",
-          "rs_vs_sector": -6.54,
-          "momentum": -12.34,
-          "r1m": 4.96
+          "rs_vs_sector": -3.94,
+          "momentum": -10.75,
+          "r1m": 7.56
         },
         {
           "symbol": "CROMPTON",
-          "rs_vs_sector": -6.97,
-          "momentum": 16.65,
-          "r1m": 4.53
+          "rs_vs_sector": 0.33,
+          "momentum": 19.89,
+          "r1m": 11.83
         },
         {
           "symbol": "DIXON",
-          "rs_vs_sector": 2.09,
-          "momentum": 24.89,
-          "r1m": 13.59
+          "rs_vs_sector": 9.41,
+          "momentum": 30.13,
+          "r1m": 20.91
         },
         {
           "symbol": "DLF",
-          "rs_vs_sector": 5.16,
-          "momentum": -3.14,
-          "r1m": 16.66
+          "rs_vs_sector": 4.9,
+          "momentum": -2.01,
+          "r1m": 16.4
         },
         {
           "symbol": "DMART",
-          "rs_vs_sector": 2.35,
-          "momentum": 19.9,
-          "r1m": 13.85
+          "rs_vs_sector": 0.5,
+          "momentum": 18.46,
+          "r1m": 12.0
         },
         {
           "symbol": "EICHERMOT",
-          "rs_vs_sector": -0.01,
-          "momentum": 11.86,
-          "r1m": 11.49
+          "rs_vs_sector": 0.27,
+          "momentum": 11.63,
+          "r1m": 11.77
         },
         {
           "symbol": "ETERNAL",
-          "rs_vs_sector": 1.51,
-          "momentum": -3.22,
-          "r1m": 13.01
+          "rs_vs_sector": -2.78,
+          "momentum": -5.18,
+          "r1m": 8.72
         },
         {
           "symbol": "GODREJPROP",
-          "rs_vs_sector": 9.08,
-          "momentum": 27.35,
-          "r1m": 20.58
+          "rs_vs_sector": 11.59,
+          "momentum": 27.97,
+          "r1m": 23.09
         },
         {
           "symbol": "HAVELLS",
-          "rs_vs_sector": -2.67,
-          "momentum": 19.38,
-          "r1m": 8.83
+          "rs_vs_sector": -1.15,
+          "momentum": 18.87,
+          "r1m": 10.35
         },
         {
           "symbol": "HDFCAMC",
-          "rs_vs_sector": 0.4,
-          "momentum": 11.23,
-          "r1m": 11.9
+          "rs_vs_sector": 2.85,
+          "momentum": 11.55,
+          "r1m": 14.35
         },
         {
           "symbol": "HEROMOTOCO",
-          "rs_vs_sector": 0.78,
-          "momentum": 9.0,
-          "r1m": 12.28
+          "rs_vs_sector": -6.02,
+          "momentum": 8.16,
+          "r1m": 5.48
         },
         {
           "symbol": "IDEA",
-          "rs_vs_sector": -15.46,
-          "momentum": 18.28,
-          "r1m": -3.96
+          "rs_vs_sector": -11.5,
+          "momentum": 19.41,
+          "r1m": 0.0
         },
         {
           "symbol": "INDHOTEL",
-          "rs_vs_sector": -1.09,
-          "momentum": -14.06,
-          "r1m": 10.41
+          "rs_vs_sector": 1.6,
+          "momentum": -16.85,
+          "r1m": 13.1
         },
         {
           "symbol": "INDIGO",
-          "rs_vs_sector": 9.23,
-          "momentum": 11.96,
-          "r1m": 20.73
+          "rs_vs_sector": 4.21,
+          "momentum": 6.46,
+          "r1m": 15.71
         },
         {
           "symbol": "JUBLFOOD",
           "rs_vs_sector": -9.92,
-          "momentum": 16.66,
+          "momentum": 14.2,
           "r1m": 1.58
         },
         {
           "symbol": "KALYANKJIL",
-          "rs_vs_sector": 16.78,
-          "momentum": 23.3,
-          "r1m": 28.28
+          "rs_vs_sector": 29.86,
+          "momentum": 27.05,
+          "r1m": 41.36
         },
         {
           "symbol": "LODHA",
-          "rs_vs_sector": 12.02,
-          "momentum": 19.87,
-          "r1m": 23.52
+          "rs_vs_sector": 11.06,
+          "momentum": 22.8,
+          "r1m": 22.56
         },
         {
           "symbol": "M&M",
-          "rs_vs_sector": 9.61,
-          "momentum": 16.0,
-          "r1m": 21.11
+          "rs_vs_sector": 8.98,
+          "momentum": 17.84,
+          "r1m": 20.48
         },
         {
           "symbol": "MARUTI",
-          "rs_vs_sector": 9.98,
-          "momentum": 18.21,
-          "r1m": 21.48
+          "rs_vs_sector": 7.83,
+          "momentum": 17.66,
+          "r1m": 19.33
         },
         {
           "symbol": "NAUKRI",
-          "rs_vs_sector": -8.25,
-          "momentum": 12.19,
-          "r1m": 3.25
-        },
-        {
-          "symbol": "NUVAMA",
-          "rs_vs_sector": -9.85,
-          "momentum": 0.01,
-          "r1m": 1.65
-        },
-        {
-          "symbol": "NYKAA",
           "rs_vs_sector": -8.94,
-          "momentum": -4.53,
+          "momentum": 12.46,
           "r1m": 2.56
         },
         {
+          "symbol": "NUVAMA",
+          "rs_vs_sector": -5.45,
+          "momentum": 4.06,
+          "r1m": 6.05
+        },
+        {
+          "symbol": "NYKAA",
+          "rs_vs_sector": -8.74,
+          "momentum": -4.2,
+          "r1m": 2.76
+        },
+        {
           "symbol": "OBEROIRLTY",
-          "rs_vs_sector": 9.59,
-          "momentum": 15.06,
-          "r1m": 21.09
+          "rs_vs_sector": 7.36,
+          "momentum": 14.21,
+          "r1m": 18.86
         },
         {
           "symbol": "PAGEIND",
-          "rs_vs_sector": -21.49,
-          "momentum": 4.14,
-          "r1m": -9.99
+          "rs_vs_sector": -18.83,
+          "momentum": 3.83,
+          "r1m": -7.33
         },
         {
           "symbol": "PAYTM",
-          "rs_vs_sector": -2.48,
-          "momentum": -0.49,
-          "r1m": 9.02
+          "rs_vs_sector": -0.38,
+          "momentum": 1.12,
+          "r1m": 11.12
         },
         {
           "symbol": "LODHA",
-          "rs_vs_sector": 12.02,
-          "momentum": 19.87,
-          "r1m": 23.52
+          "rs_vs_sector": 11.06,
+          "momentum": 22.8,
+          "r1m": 22.56
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 11.5
     },
     "CNXPSE": {
       "points": [
         {
           "symbol": "BEL",
-          "rs_vs_sector": 4.38,
-          "momentum": 11.08,
-          "r1m": 10.99
+          "rs_vs_sector": 6.81,
+          "momentum": 11.56,
+          "r1m": 13.42
         },
         {
           "symbol": "BHEL",
-          "rs_vs_sector": 1.49,
-          "momentum": 7.97,
-          "r1m": 8.1
+          "rs_vs_sector": 8.55,
+          "momentum": 11.56,
+          "r1m": 15.16
         },
         {
           "symbol": "BPCL",
-          "rs_vs_sector": 1.1,
-          "momentum": 9.75,
-          "r1m": 7.71
+          "rs_vs_sector": -0.4,
+          "momentum": 11.43,
+          "r1m": 6.21
         },
         {
           "symbol": "COALINDIA",
-          "rs_vs_sector": -7.16,
-          "momentum": 1.71,
-          "r1m": -0.55
+          "rs_vs_sector": -5.38,
+          "momentum": 3.03,
+          "r1m": 1.23
         },
         {
           "symbol": "CONCOR",
-          "rs_vs_sector": -6.08,
-          "momentum": 14.68,
-          "r1m": 0.53
-        },
-        {
-          "symbol": "GAIL",
-          "rs_vs_sector": 8.8,
-          "momentum": 4.86,
-          "r1m": 15.41
-        },
-        {
-          "symbol": "HAL",
-          "rs_vs_sector": 1.69,
-          "momentum": 0.64,
-          "r1m": 8.3
-        },
-        {
-          "symbol": "HINDPETRO",
-          "rs_vs_sector": 6.16,
-          "momentum": 8.73,
-          "r1m": 12.77
-        },
-        {
-          "symbol": "IOC",
-          "rs_vs_sector": 2.98,
-          "momentum": 5.71,
-          "r1m": 9.59
-        },
-        {
-          "symbol": "IRFC",
-          "rs_vs_sector": 2.86,
-          "momentum": 11.56,
-          "r1m": 9.47
-        },
-        {
-          "symbol": "NHPC",
           "rs_vs_sector": -3.67,
-          "momentum": -0.87,
+          "momentum": 20.38,
           "r1m": 2.94
         },
         {
+          "symbol": "GAIL",
+          "rs_vs_sector": 7.09,
+          "momentum": 2.12,
+          "r1m": 13.7
+        },
+        {
+          "symbol": "HAL",
+          "rs_vs_sector": 4.85,
+          "momentum": 0.17,
+          "r1m": 11.46
+        },
+        {
+          "symbol": "HINDPETRO",
+          "rs_vs_sector": 6.12,
+          "momentum": 7.26,
+          "r1m": 12.73
+        },
+        {
+          "symbol": "IOC",
+          "rs_vs_sector": 3.72,
+          "momentum": 5.6,
+          "r1m": 10.33
+        },
+        {
+          "symbol": "IRFC",
+          "rs_vs_sector": 5.42,
+          "momentum": 14.06,
+          "r1m": 12.03
+        },
+        {
+          "symbol": "NHPC",
+          "rs_vs_sector": -3.64,
+          "momentum": -4.02,
+          "r1m": 2.97
+        },
+        {
           "symbol": "NMDC",
-          "rs_vs_sector": -3.59,
-          "momentum": 21.85,
-          "r1m": 3.02
+          "rs_vs_sector": -5.11,
+          "momentum": 22.72,
+          "r1m": 1.5
         },
         {
           "symbol": "NTPC",
-          "rs_vs_sector": 1.39,
-          "momentum": 6.66,
-          "r1m": 8.0
+          "rs_vs_sector": -3.1,
+          "momentum": 4.33,
+          "r1m": 3.51
         },
         {
           "symbol": "ONGC",
-          "rs_vs_sector": -7.67,
-          "momentum": 2.65,
-          "r1m": -1.06
+          "rs_vs_sector": -7.59,
+          "momentum": 2.93,
+          "r1m": -0.98
         },
         {
           "symbol": "PFC",
-          "rs_vs_sector": -0.76,
-          "momentum": 10.49,
-          "r1m": 5.85
+          "rs_vs_sector": -1.22,
+          "momentum": 11.5,
+          "r1m": 5.39
         },
         {
           "symbol": "POWERGRID",
-          "rs_vs_sector": 0.99,
-          "momentum": 1.99,
-          "r1m": 7.6
+          "rs_vs_sector": -4.14,
+          "momentum": 0.4,
+          "r1m": 2.47
         },
         {
           "symbol": "RECLTD",
-          "rs_vs_sector": -3.62,
-          "momentum": 7.94,
-          "r1m": 2.99
+          "rs_vs_sector": -1.53,
+          "momentum": 10.35,
+          "r1m": 5.08
         },
         {
           "symbol": "RVNL",
-          "rs_vs_sector": -4.24,
-          "momentum": 14.22,
-          "r1m": 2.37
+          "rs_vs_sector": 0.76,
+          "momentum": 17.32,
+          "r1m": 7.37
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 6.61
     },
     "NIFTY_CONSR_DURBL": {
       "points": [
         {
           "symbol": "TITAN",
-          "rs_vs_sector": -5.48,
-          "momentum": 14.6,
-          "r1m": 6.34
+          "rs_vs_sector": -5.66,
+          "momentum": 15.04,
+          "r1m": 6.16
         },
         {
           "symbol": "KALYANKJIL",
-          "rs_vs_sector": 16.46,
-          "momentum": 23.3,
-          "r1m": 28.28
+          "rs_vs_sector": 29.54,
+          "momentum": 27.05,
+          "r1m": 41.36
         },
         {
           "symbol": "CROMPTON",
-          "rs_vs_sector": -7.29,
-          "momentum": 16.65,
-          "r1m": 4.53
+          "rs_vs_sector": 0.01,
+          "momentum": 19.89,
+          "r1m": 11.83
         },
         {
           "symbol": "AMBER",
-          "rs_vs_sector": -2.59,
-          "momentum": 20.8,
-          "r1m": 9.23
+          "rs_vs_sector": 4.23,
+          "momentum": 27.37,
+          "r1m": 16.05
         },
         {
           "symbol": "BLUESTARCO",
-          "rs_vs_sector": -6.86,
-          "momentum": -12.34,
-          "r1m": 4.96
+          "rs_vs_sector": -4.26,
+          "momentum": -10.75,
+          "r1m": 7.56
         },
         {
           "symbol": "VOLTAS",
-          "rs_vs_sector": -0.01,
-          "momentum": 16.21,
-          "r1m": 11.81
+          "rs_vs_sector": 3.36,
+          "momentum": 16.51,
+          "r1m": 15.18
         },
         {
           "symbol": "HAVELLS",
-          "rs_vs_sector": -2.99,
-          "momentum": 19.38,
-          "r1m": 8.83
+          "rs_vs_sector": -1.47,
+          "momentum": 18.87,
+          "r1m": 10.35
         },
         {
           "symbol": "PGEL",
-          "rs_vs_sector": -6.09,
-          "momentum": 10.26,
-          "r1m": 5.73
+          "rs_vs_sector": -3.25,
+          "momentum": 10.34,
+          "r1m": 8.57
         },
         {
           "symbol": "DIXON",
-          "rs_vs_sector": 1.77,
-          "momentum": 24.89,
-          "r1m": 13.59
+          "rs_vs_sector": 9.09,
+          "momentum": 30.13,
+          "r1m": 20.91
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 11.82
     },
     "CNXINFRA": {
       "points": [
         {
           "symbol": "ULTRACEMCO",
-          "rs_vs_sector": 6.0,
-          "momentum": 5.3,
-          "r1m": 14.69
+          "rs_vs_sector": 5.44,
+          "momentum": 5.35,
+          "r1m": 14.13
         },
         {
           "symbol": "TATAPOWER",
-          "rs_vs_sector": -14.93,
-          "momentum": 1.98,
-          "r1m": -6.24
+          "rs_vs_sector": -13.02,
+          "momentum": 1.85,
+          "r1m": -4.33
         },
         {
           "symbol": "SIEMENS",
-          "rs_vs_sector": 2.12,
-          "momentum": 19.72,
-          "r1m": 10.81
+          "rs_vs_sector": 3.59,
+          "momentum": 21.58,
+          "r1m": 12.28
         },
         {
           "symbol": "SHREECEM",
-          "rs_vs_sector": 4.57,
-          "momentum": 6.3,
-          "r1m": 13.26
+          "rs_vs_sector": 2.03,
+          "momentum": 4.64,
+          "r1m": 10.72
         },
         {
           "symbol": "RELIANCE",
-          "rs_vs_sector": 9.81,
-          "momentum": 10.61,
-          "r1m": 18.5
+          "rs_vs_sector": 8.84,
+          "momentum": 11.15,
+          "r1m": 17.53
         },
         {
           "symbol": "POWERGRID",
-          "rs_vs_sector": -1.09,
-          "momentum": 1.99,
-          "r1m": 7.6
+          "rs_vs_sector": -6.22,
+          "momentum": 0.4,
+          "r1m": 2.47
         },
         {
           "symbol": "ONGC",
-          "rs_vs_sector": -9.75,
-          "momentum": 2.65,
-          "r1m": -1.06
+          "rs_vs_sector": -9.67,
+          "momentum": 2.93,
+          "r1m": -0.98
         },
         {
           "symbol": "NTPC",
-          "rs_vs_sector": -0.69,
-          "momentum": 6.66,
-          "r1m": 8.0
+          "rs_vs_sector": -5.18,
+          "momentum": 4.33,
+          "r1m": 3.51
         },
         {
           "symbol": "MOTHERSON",
-          "rs_vs_sector": -0.61,
-          "momentum": 3.91,
-          "r1m": 8.08
+          "rs_vs_sector": -2.48,
+          "momentum": 5.84,
+          "r1m": 6.21
         },
         {
           "symbol": "MAXHEALTH",
-          "rs_vs_sector": 15.91,
-          "momentum": 19.5,
-          "r1m": 24.6
+          "rs_vs_sector": 11.64,
+          "momentum": 18.29,
+          "r1m": 20.33
         },
         {
           "symbol": "LT",
-          "rs_vs_sector": 0.77,
-          "momentum": 5.16,
-          "r1m": 9.46
+          "rs_vs_sector": -1.96,
+          "momentum": 4.59,
+          "r1m": 6.73
         },
         {
           "symbol": "IOC",
-          "rs_vs_sector": 0.9,
-          "momentum": 5.71,
-          "r1m": 9.59
+          "rs_vs_sector": 1.64,
+          "momentum": 5.6,
+          "r1m": 10.33
         },
         {
           "symbol": "INDUSTOWER",
-          "rs_vs_sector": -9.94,
-          "momentum": -1.05,
-          "r1m": -1.25
+          "rs_vs_sector": -6.54,
+          "momentum": 0.45,
+          "r1m": 2.15
         },
         {
           "symbol": "INDIGO",
-          "rs_vs_sector": 12.04,
-          "momentum": 11.96,
-          "r1m": 20.73
+          "rs_vs_sector": 7.02,
+          "momentum": 6.46,
+          "r1m": 15.71
         },
         {
           "symbol": "INDHOTEL",
-          "rs_vs_sector": 1.72,
-          "momentum": -14.06,
-          "r1m": 10.41
+          "rs_vs_sector": 4.41,
+          "momentum": -16.85,
+          "r1m": 13.1
         },
         {
           "symbol": "HINDPETRO",
-          "rs_vs_sector": 4.08,
-          "momentum": 8.73,
-          "r1m": 12.77
+          "rs_vs_sector": 4.04,
+          "momentum": 7.26,
+          "r1m": 12.73
         },
         {
           "symbol": "GRASIM",
-          "rs_vs_sector": 1.75,
-          "momentum": 11.02,
-          "r1m": 10.44
+          "rs_vs_sector": -2.91,
+          "momentum": 9.93,
+          "r1m": 5.78
         },
         {
           "symbol": "GODREJPROP",
-          "rs_vs_sector": 11.89,
-          "momentum": 27.35,
-          "r1m": 20.58
+          "rs_vs_sector": 14.4,
+          "momentum": 27.97,
+          "r1m": 23.09
         },
         {
           "symbol": "GAIL",
-          "rs_vs_sector": 6.72,
-          "momentum": 4.86,
-          "r1m": 15.41
+          "rs_vs_sector": 5.01,
+          "momentum": 2.12,
+          "r1m": 13.7
         },
         {
           "symbol": "DLF",
-          "rs_vs_sector": 7.97,
-          "momentum": -3.14,
-          "r1m": 16.66
+          "rs_vs_sector": 7.71,
+          "momentum": -2.01,
+          "r1m": 16.4
         },
         {
           "symbol": "CUMMINSIND",
-          "rs_vs_sector": -13.81,
-          "momentum": 12.34,
-          "r1m": -5.12
+          "rs_vs_sector": -12.48,
+          "momentum": 13.71,
+          "r1m": -3.79
         },
         {
           "symbol": "CGPOWER",
-          "rs_vs_sector": -10.47,
-          "momentum": 7.45,
-          "r1m": -1.78
+          "rs_vs_sector": -6.97,
+          "momentum": 9.73,
+          "r1m": 1.72
         },
         {
           "symbol": "BPCL",
-          "rs_vs_sector": -0.98,
-          "momentum": 9.75,
-          "r1m": 7.71
+          "rs_vs_sector": -2.48,
+          "momentum": 11.43,
+          "r1m": 6.21
         },
         {
           "symbol": "BHARTIARTL",
-          "rs_vs_sector": 0.14,
-          "momentum": -5.44,
-          "r1m": 8.83
+          "rs_vs_sector": -2.42,
+          "momentum": -5.15,
+          "r1m": 6.27
         },
         {
           "symbol": "BHARATFORG",
-          "rs_vs_sector": -4.95,
-          "momentum": 14.36,
-          "r1m": 3.74
+          "rs_vs_sector": -2.89,
+          "momentum": 16.49,
+          "r1m": 5.8
         },
         {
           "symbol": "ASHOKLEY",
-          "rs_vs_sector": -3.71,
-          "momentum": 19.17,
-          "r1m": 4.98
+          "rs_vs_sector": -6.43,
+          "momentum": 18.0,
+          "r1m": 2.26
         },
         {
           "symbol": "APOLLOHOSP",
-          "rs_vs_sector": 2.21,
-          "momentum": 7.56,
-          "r1m": 10.9
+          "rs_vs_sector": -0.85,
+          "momentum": 4.77,
+          "r1m": 7.84
         },
         {
           "symbol": "AMBUJACEM",
-          "rs_vs_sector": 2.11,
-          "momentum": 15.19,
-          "r1m": 10.8
+          "rs_vs_sector": 2.39,
+          "momentum": 17.26,
+          "r1m": 11.08
         },
         {
           "symbol": "ADANIPORTS",
-          "rs_vs_sector": -9.65,
-          "momentum": -9.13,
-          "r1m": -0.96
+          "rs_vs_sector": -7.74,
+          "momentum": -8.43,
+          "r1m": 0.95
         },
         {
           "symbol": "ADANIGREEN",
-          "rs_vs_sector": -11.15,
-          "momentum": 1.58,
-          "r1m": -2.46
+          "rs_vs_sector": -15.13,
+          "momentum": 0.88,
+          "r1m": -6.44
         }
       ],
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "sector_1m": 8.69
     }
   },
   "sector_scanner": [
     {
       "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "ANGELONE",
-      "stock_1m": 31.28,
+      "stock": "KALYANKJIL",
+      "stock_1m": 41.36,
       "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_CONSR_DURBL",
+      "stock": "KALYANKJIL",
+      "stock_1m": 41.36,
+      "sector_1m": 11.82,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "ANGELONE",
+      "stock_1m": 36.42,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_CAPITAL_MKT",
+      "stock": "ANGELONE",
+      "stock_1m": 36.42,
+      "sector_1m": 17.86,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXPHARMA",
+      "stock": "GLENMARK",
+      "stock_1m": 26.81,
+      "sector_1m": 9.14,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_HEALTHCARE",
+      "stock": "GLENMARK",
+      "stock_1m": 26.81,
+      "sector_1m": 9.45,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXAUTO",
       "stock": "UNOMINDA",
-      "stock_1m": 28.03,
+      "stock_1m": 26.98,
       "sector_1m": 10.84,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "KALYANKJIL",
-      "stock_1m": 28.28,
-      "sector_1m": 11.5,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXPHARMA",
       "stock": "DIVISLAB",
-      "stock_1m": 25.81,
+      "stock_1m": 24.07,
       "sector_1m": 9.14,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_CONSR_DURBL",
-      "stock": "KALYANKJIL",
-      "stock_1m": 28.28,
-      "sector_1m": 11.82,
       "signal": "Sector Leader"
     },
     {
       "sector": "NIFTY_HEALTHCARE",
       "stock": "DIVISLAB",
-      "stock_1m": 25.81,
+      "stock_1m": 24.07,
       "sector_1m": 9.45,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXINFRA",
-      "stock": "MAXHEALTH",
-      "stock_1m": 24.6,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_HEALTHCARE",
-      "stock": "MAXHEALTH",
-      "stock_1m": 24.6,
-      "sector_1m": 9.45,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_TOP_10_EW",
-      "stock": "HDFCBANK",
-      "stock_1m": 27.95,
-      "sector_1m": 13.41,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_CAPITAL_MKT",
-      "stock": "ANGELONE",
-      "stock_1m": 31.28,
-      "sector_1m": 17.86,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXREALTY",
-      "stock": "PRESTIGE",
-      "stock_1m": 31.47,
-      "sector_1m": 19.01,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXINFRA",
-      "stock": "INDIGO",
-      "stock_1m": 20.73,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "LODHA",
-      "stock_1m": 23.52,
-      "sector_1m": 11.5,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "LODHA",
-      "stock_1m": 23.52,
-      "sector_1m": 11.5,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXINFRA",
       "stock": "GODREJPROP",
-      "stock_1m": 20.58,
+      "stock_1m": 23.09,
       "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXENERGY",
-      "stock": "RELIANCE",
-      "stock_1m": 18.5,
-      "sector_1m": 7.15,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXFINANCE",
-      "stock": "HDFCBANK",
-      "stock_1m": 27.95,
-      "sector_1m": 16.64,
       "signal": "Sector Leader"
     },
     {
       "sector": "NIFTY_NEW_CONSUMP",
       "stock": "360ONE",
-      "stock_1m": 22.23,
+      "stock_1m": 24.16,
       "sector_1m": 11.5,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXAUTO",
-      "stock": "MARUTI",
-      "stock_1m": 21.48,
-      "sector_1m": 10.84,
+      "sector": "NIFTY_TOP_10_EW",
+      "stock": "HDFCBANK",
+      "stock_1m": 25.3,
+      "sector_1m": 13.41,
       "signal": "Sector Leader"
     },
     {
-      "sector": "BANKNIFTY",
-      "stock": "HDFCBANK",
-      "stock_1m": 27.95,
-      "sector_1m": 17.34,
+      "sector": "CNXINFRA",
+      "stock": "MAXHEALTH",
+      "stock_1m": 20.33,
+      "sector_1m": 8.69,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "GODREJPROP",
+      "stock_1m": 23.09,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "LODHA",
+      "stock_1m": 22.56,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "LODHA",
+      "stock_1m": 22.56,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_HEALTHCARE",
+      "stock": "MAXHEALTH",
+      "stock_1m": 20.33,
+      "sector_1m": 9.45,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXENERGY",
+      "stock": "RELIANCE",
+      "stock_1m": 17.53,
+      "sector_1m": 7.15,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXAUTO",
       "stock": "M&M",
-      "stock_1m": 21.11,
+      "stock_1m": 20.48,
       "sector_1m": 10.84,
       "signal": "Sector Leader"
     },
     {
       "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "MARUTI",
-      "stock_1m": 21.48,
+      "stock": "DIXON",
+      "stock_1m": 20.91,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_CONSR_DURBL",
+      "stock": "DIXON",
+      "stock_1m": 20.91,
+      "sector_1m": 11.82,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "M&M",
+      "stock_1m": 20.48,
       "sector_1m": 11.5,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXINFRA",
       "stock": "RELIANCE",
-      "stock_1m": 18.5,
+      "stock_1m": 17.53,
       "sector_1m": 8.69,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXPHARMA",
-      "stock": "GLENMARK",
-      "stock_1m": 18.81,
-      "sector_1m": 9.14,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "M&M",
-      "stock_1m": 21.11,
-      "sector_1m": 11.5,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "OBEROIRLTY",
-      "stock_1m": 21.09,
-      "sector_1m": 11.5,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_HEALTHCARE",
-      "stock": "GLENMARK",
-      "stock_1m": 18.81,
-      "sector_1m": 9.45,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "INDIGO",
-      "stock_1m": 20.73,
-      "sector_1m": 11.5,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "GODREJPROP",
-      "stock_1m": 20.58,
-      "sector_1m": 11.5,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_CAPITAL_MKT",
-      "stock": "MCX",
-      "stock_1m": 26.92,
-      "sector_1m": 17.86,
+      "sector": "CNXFINANCE",
+      "stock": "HDFCBANK",
+      "stock_1m": 25.3,
+      "sector_1m": 16.64,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXPSE",
-      "stock": "GAIL",
-      "stock_1m": 15.41,
+      "stock": "BHEL",
+      "stock_1m": 15.16,
       "sector_1m": 6.61,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXAUTO",
+      "stock": "MARUTI",
+      "stock_1m": 19.33,
+      "sector_1m": 10.84,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXENERGY",
+      "stock": "BHEL",
+      "stock_1m": 15.16,
+      "sector_1m": 7.15,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "BANKNIFTY",
+      "stock": "HDFCBANK",
+      "stock_1m": 25.3,
+      "sector_1m": 17.34,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "MARUTI",
+      "stock_1m": 19.33,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXINFRA",
+      "stock": "DLF",
+      "stock_1m": 16.4,
+      "sector_1m": 8.69,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXENERGY",
       "stock": "PETRONET",
-      "stock_1m": 15.86,
+      "stock_1m": 14.82,
       "sector_1m": 7.15,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "OBEROIRLTY",
+      "stock_1m": 18.86,
+      "sector_1m": 11.5,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXENERGY",
-      "stock": "GAIL",
-      "stock_1m": 15.41,
+      "stock": "ABB",
+      "stock_1m": 14.46,
       "sector_1m": 7.15,
       "signal": "Sector Leader"
     },
     {
-      "sector": "NIFTY_TOP_10_EW",
-      "stock": "ICICIBANK",
-      "stock_1m": 21.53,
-      "sector_1m": 13.41,
+      "sector": "NIFTY_CAPITAL_MKT",
+      "stock": "MCX",
+      "stock_1m": 25.13,
+      "sector_1m": 17.86,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXINFRA",
-      "stock": "DLF",
-      "stock_1m": 16.66,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXMETAL",
-      "stock": "JINDALSTEL",
-      "stock_1m": 8.02,
-      "sector_1m": 1.11,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXINFRA",
+      "sector": "CNXPSE",
       "stock": "GAIL",
-      "stock_1m": 15.41,
+      "stock_1m": 13.7,
+      "sector_1m": 6.61,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXFINANCE",
+      "stock": "LICHSGFIN",
+      "stock_1m": 23.69,
+      "sector_1m": 16.64,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXINFRA",
+      "stock": "INDIGO",
+      "stock_1m": 15.71,
       "sector_1m": 8.69,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXPSE",
-      "stock": "HINDPETRO",
-      "stock_1m": 12.77,
+      "stock": "BEL",
+      "stock_1m": 13.42,
       "sector_1m": 6.61,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXINFRA",
-      "stock": "ULTRACEMCO",
-      "stock_1m": 14.69,
-      "sector_1m": 8.69,
+      "sector": "CNXMETAL",
+      "stock": "JINDALSTEL",
+      "stock_1m": 7.78,
+      "sector_1m": 1.11,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXENERGY",
+      "stock": "GAIL",
+      "stock_1m": 13.7,
+      "sector_1m": 7.15,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXMETAL",
+      "stock": "HINDZINC",
+      "stock_1m": 7.57,
+      "sector_1m": 1.11,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_CAPITAL_MKT",
+      "stock": "360ONE",
+      "stock_1m": 24.16,
+      "sector_1m": 17.86,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXPSE",
+      "stock": "HINDPETRO",
+      "stock_1m": 12.73,
+      "sector_1m": 6.61,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXREALTY",
+      "stock": "PRESTIGE",
+      "stock_1m": 24.8,
+      "sector_1m": 19.01,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXENERGY",
       "stock": "HINDPETRO",
-      "stock_1m": 12.77,
+      "stock_1m": 12.73,
       "sector_1m": 7.15,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXPHARMA",
-      "stock": "LAURUSLABS",
-      "stock_1m": 14.69,
-      "sector_1m": 9.14,
+      "sector": "NIFTY_IND_DEFENCE",
+      "stock": "BDL",
+      "stock_1m": 16.63,
+      "sector_1m": 11.05,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXIT",
-      "stock": "TECHM",
-      "stock_1m": 7.43,
-      "sector_1m": 2.11,
+      "sector": "CNXINFRA",
+      "stock": "ULTRACEMCO",
+      "stock_1m": 14.13,
+      "sector_1m": 8.69,
       "signal": "Sector Leader"
     },
     {
-      "sector": "NIFTY_HEALTHCARE",
-      "stock": "LAURUSLABS",
-      "stock_1m": 14.69,
-      "sector_1m": 9.45,
+      "sector": "CNXPSE",
+      "stock": "IRFC",
+      "stock_1m": 12.03,
+      "sector_1m": 6.61,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXAUTO",
+      "stock": "EXIDEIND",
+      "stock_1m": 16.1,
+      "sector_1m": 10.84,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXENERGY",
+      "stock": "SIEMENS",
+      "stock_1m": 12.28,
+      "sector_1m": 7.15,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXINFRA",
+      "stock": "GAIL",
+      "stock_1m": 13.7,
+      "sector_1m": 8.69,
       "signal": "Sector Leader"
     },
     {
       "sector": "NIFTY_NEW_CONSUMP",
       "stock": "DLF",
-      "stock_1m": 16.66,
+      "stock_1m": 16.4,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "BANKNIFTY",
+      "stock": "PNB",
+      "stock_1m": 22.21,
+      "sector_1m": 17.34,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXPSE",
+      "stock": "HAL",
+      "stock_1m": 11.46,
+      "sector_1m": 6.61,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "BANKNIFTY",
+      "stock": "IDFCFIRSTB",
+      "stock_1m": 22.1,
+      "sector_1m": 17.34,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "AMBER",
+      "stock_1m": 16.05,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXINFRA",
+      "stock": "INDHOTEL",
+      "stock_1m": 13.1,
+      "sector_1m": 8.69,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_TOP_10_EW",
+      "stock": "ICICIBANK",
+      "stock_1m": 17.74,
+      "sector_1m": 13.41,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_CONSR_DURBL",
+      "stock": "AMBER",
+      "stock_1m": 16.05,
+      "sector_1m": 11.82,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "INDIGO",
+      "stock_1m": 15.71,
       "sector_1m": 11.5,
       "signal": "Sector Leader"
     },
     {
       "sector": "NIFTY_TOP_10_EW",
       "stock": "RELIANCE",
-      "stock_1m": 18.5,
+      "stock_1m": 17.53,
       "sector_1m": 13.41,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXIT",
-      "stock": "COFORGE",
-      "stock_1m": 7.03,
-      "sector_1m": 2.11,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXFINANCE",
-      "stock": "ICICIBANK",
-      "stock_1m": 21.53,
-      "sector_1m": 16.64,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXENERGY",
-      "stock": "ABB",
-      "stock_1m": 11.99,
-      "sector_1m": 7.15,
+      "sector": "CNXREALTY",
+      "stock": "GODREJPROP",
+      "stock_1m": 23.09,
+      "sector_1m": 19.01,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXINFRA",
-      "stock": "SHREECEM",
-      "stock_1m": 13.26,
+      "stock": "HINDPETRO",
+      "stock_1m": 12.73,
+      "sector_1m": 8.69,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXFMCG",
+      "stock": "MARICO",
+      "stock_1m": 17.84,
+      "sector_1m": 13.8,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXPSE",
+      "stock": "IOC",
+      "stock_1m": 10.33,
+      "sector_1m": 6.61,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXINFRA",
+      "stock": "SIEMENS",
+      "stock_1m": 12.28,
       "sector_1m": 8.69,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXREALTY",
       "stock": "LODHA",
-      "stock_1m": 23.52,
+      "stock_1m": 22.56,
       "sector_1m": 19.01,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPSE",
-      "stock": "BEL",
-      "stock_1m": 10.99,
-      "sector_1m": 6.61,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_CAPITAL_MKT",
-      "stock": "360ONE",
-      "stock_1m": 22.23,
-      "sector_1m": 17.86,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "BANKNIFTY",
-      "stock": "ICICIBANK",
-      "stock_1m": 21.53,
-      "sector_1m": 17.34,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXINFRA",
-      "stock": "HINDPETRO",
-      "stock_1m": 12.77,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "BANKNIFTY",
-      "stock": "IDFCFIRSTB",
-      "stock_1m": 21.25,
-      "sector_1m": 17.34,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPHARMA",
-      "stock": "TORNTPHARM",
-      "stock_1m": 13.03,
-      "sector_1m": 9.14,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXMETAL",
-      "stock": "HINDZINC",
-      "stock_1m": 4.94,
-      "sector_1m": 1.11,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_TOP_10_EW",
-      "stock": "ITC",
-      "stock_1m": 17.19,
-      "sector_1m": 13.41,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXENERGY",
-      "stock": "SIEMENS",
-      "stock_1m": 10.81,
-      "sector_1m": 7.15,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_HEALTHCARE",
-      "stock": "TORNTPHARM",
-      "stock_1m": 13.03,
-      "sector_1m": 9.45,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXMETAL",
-      "stock": "HINDALCO",
-      "stock_1m": 4.63,
-      "sector_1m": 1.11,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXFMCG",
-      "stock": "ITC",
-      "stock_1m": 17.19,
-      "sector_1m": 13.8,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "BANKNIFTY",
-      "stock": "PNB",
-      "stock_1m": 20.66,
-      "sector_1m": 17.34,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXAUTO",
-      "stock": "EXIDEIND",
-      "stock_1m": 14.13,
-      "sector_1m": 10.84,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXFINANCE",
-      "stock": "SBIN",
-      "stock_1m": 19.82,
-      "sector_1m": 16.64,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPSE",
-      "stock": "IOC",
-      "stock_1m": 9.59,
-      "sector_1m": 6.61,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXFINANCE",
       "stock": "ICICIPRULI",
-      "stock_1m": 19.53,
+      "stock_1m": 20.05,
       "sector_1m": 16.64,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXPSE",
-      "stock": "IRFC",
-      "stock_1m": 9.47,
-      "sector_1m": 6.61,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXIT",
-      "stock": "TCS",
-      "stock_1m": 4.93,
-      "sector_1m": 2.11,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPHARMA",
-      "stock": "AUROPHARMA",
-      "stock_1m": 11.93,
-      "sector_1m": 9.14,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPHARMA",
-      "stock": "SUNPHARMA",
-      "stock_1m": 11.87,
-      "sector_1m": 9.14,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXMETAL",
-      "stock": "VEDL",
-      "stock_1m": 3.68,
-      "sector_1m": 1.11,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "BANKNIFTY",
-      "stock": "SBIN",
-      "stock_1m": 19.82,
-      "sector_1m": 17.34,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_HEALTHCARE",
-      "stock": "AUROPHARMA",
-      "stock_1m": 11.93,
-      "sector_1m": 9.45,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXENERGY",
-      "stock": "IOC",
-      "stock_1m": 9.59,
-      "sector_1m": 7.15,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_HEALTHCARE",
-      "stock": "SUNPHARMA",
-      "stock_1m": 11.87,
-      "sector_1m": 9.45,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "DMART",
-      "stock_1m": 13.85,
-      "sector_1m": 11.5,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXINFRA",
-      "stock": "APOLLOHOSP",
-      "stock_1m": 10.9,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXINFRA",
-      "stock": "SIEMENS",
-      "stock_1m": 10.81,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXINFRA",
-      "stock": "AMBUJACEM",
-      "stock_1m": 10.8,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "DIXON",
-      "stock_1m": 13.59,
-      "sector_1m": 11.5,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXREALTY",
-      "stock": "OBEROIRLTY",
-      "stock_1m": 21.09,
-      "sector_1m": 19.01,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXMETAL",
-      "stock": "NMDC",
-      "stock_1m": 3.02,
-      "sector_1m": 1.11,
-      "signal": "Sector Leader"
-    },
-    {
       "sector": "NIFTY_CONSR_DURBL",
-      "stock": "DIXON",
-      "stock_1m": 13.59,
+      "stock": "VOLTAS",
+      "stock_1m": 15.18,
       "sector_1m": 11.82,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXINFRA",
-      "stock": "GRASIM",
-      "stock_1m": 10.44,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXFMCG",
-      "stock": "HINDUNILVR",
-      "stock_1m": 15.53,
-      "sector_1m": 13.8,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXINFRA",
-      "stock": "INDHOTEL",
-      "stock_1m": 10.41,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_HEALTHCARE",
-      "stock": "FORTIS",
-      "stock_1m": 11.14,
-      "sector_1m": 9.45,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPSE",
-      "stock": "HAL",
-      "stock_1m": 8.3,
-      "sector_1m": 6.61,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXREALTY",
-      "stock": "GODREJPROP",
-      "stock_1m": 20.58,
-      "sector_1m": 19.01,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "ETERNAL",
-      "stock_1m": 13.01,
-      "sector_1m": 11.5,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPSE",
-      "stock": "BHEL",
-      "stock_1m": 8.1,
-      "sector_1m": 6.61,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_HEALTHCARE",
-      "stock": "APOLLOHOSP",
-      "stock_1m": 10.9,
-      "sector_1m": 9.45,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXAUTO",
-      "stock": "HEROMOTOCO",
-      "stock_1m": 12.28,
-      "sector_1m": 10.84,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPHARMA",
-      "stock": "MANKIND",
-      "stock_1m": 10.56,
-      "sector_1m": 9.14,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPSE",
-      "stock": "NTPC",
-      "stock_1m": 8.0,
-      "sector_1m": 6.61,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXIT",
-      "stock": "INFY",
-      "stock_1m": 3.31,
-      "sector_1m": 2.11,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_HEALTHCARE",
-      "stock": "MANKIND",
-      "stock_1m": 10.56,
-      "sector_1m": 9.45,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPSE",
-      "stock": "BPCL",
-      "stock_1m": 7.71,
-      "sector_1m": 6.61,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXPSE",
-      "stock": "POWERGRID",
-      "stock_1m": 7.6,
-      "sector_1m": 6.61,
-      "signal": "Sector Leader"
-    },
-    {
       "sector": "CNXENERGY",
-      "stock": "BHEL",
-      "stock_1m": 8.1,
-      "sector_1m": 7.15,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXINFRA",
       "stock": "IOC",
-      "stock_1m": 9.59,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXENERGY",
-      "stock": "NTPC",
-      "stock_1m": 8.0,
+      "stock_1m": 10.33,
       "sector_1m": 7.15,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXAUTO",
       "stock": "BOSCHLTD",
-      "stock_1m": 11.64,
-      "sector_1m": 10.84,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "NIFTY_NEW_CONSUMP",
-      "stock": "HEROMOTOCO",
-      "stock_1m": 12.28,
-      "sector_1m": 11.5,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXINFRA",
-      "stock": "LT",
-      "stock_1m": 9.46,
-      "sector_1m": 8.69,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXAUTO",
-      "stock": "EICHERMOT",
-      "stock_1m": 11.49,
+      "stock_1m": 13.98,
       "sector_1m": 10.84,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXFMCG",
-      "stock": "UNITDSPR",
-      "stock_1m": 14.39,
+      "stock": "HINDUNILVR",
+      "stock_1m": 16.7,
       "sector_1m": 13.8,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXENERGY",
-      "stock": "BPCL",
-      "stock_1m": 7.71,
-      "sector_1m": 7.15,
-      "signal": "Sector Leader"
-    },
-    {
-      "sector": "CNXENERGY",
-      "stock": "POWERGRID",
-      "stock_1m": 7.6,
-      "sector_1m": 7.15,
       "signal": "Sector Leader"
     },
     {
       "sector": "NIFTY_NEW_CONSUMP",
       "stock": "HDFCAMC",
-      "stock_1m": 11.9,
+      "stock_1m": 14.35,
       "sector_1m": 11.5,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXFINANCE",
-      "stock": "BAJFINANCE",
-      "stock_1m": 16.89,
-      "sector_1m": 16.64,
+      "sector": "CNXIT",
+      "stock": "TCS",
+      "stock_1m": 4.89,
+      "sector_1m": 2.11,
       "signal": "Sector Leader"
     },
     {
-      "sector": "CNXFMCG",
-      "stock": "MARICO",
-      "stock_1m": 14.05,
-      "sector_1m": 13.8,
+      "sector": "NIFTY_IND_DEFENCE",
+      "stock": "MAZDOCK",
+      "stock_1m": 13.75,
+      "sector_1m": 11.05,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_TOP_10_EW",
+      "stock": "ITC",
+      "stock_1m": 16.06,
+      "sector_1m": 13.41,
       "signal": "Sector Leader"
     },
     {
       "sector": "NIFTY_TOP_10_EW",
       "stock": "AXISBANK",
-      "stock_1m": 13.55,
+      "stock_1m": 15.89,
       "sector_1m": 13.41,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXINFRA",
-      "stock": "BHARTIARTL",
-      "stock_1m": 8.83,
+      "stock": "AMBUJACEM",
+      "stock_1m": 11.08,
       "sector_1m": 8.69,
       "signal": "Sector Leader"
     },
     {
+      "sector": "NIFTY_IND_DEFENCE",
+      "stock": "BEL",
+      "stock_1m": 13.42,
+      "sector_1m": 11.05,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXFMCG",
+      "stock": "ITC",
+      "stock_1m": 16.06,
+      "sector_1m": 13.8,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXINFRA",
+      "stock": "SHREECEM",
+      "stock_1m": 10.72,
+      "sector_1m": 8.69,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXMETAL",
+      "stock": "HINDALCO",
+      "stock_1m": 2.89,
+      "sector_1m": 1.11,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXINFRA",
+      "stock": "IOC",
+      "stock_1m": 10.33,
+      "sector_1m": 8.69,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "INDHOTEL",
+      "stock_1m": 13.1,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXFINANCE",
+      "stock": "SBIN",
+      "stock_1m": 18.07,
+      "sector_1m": 16.64,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXMETAL",
+      "stock": "VEDL",
+      "stock_1m": 2.36,
+      "sector_1m": 1.11,
+      "signal": "Sector Leader"
+    },
+    {
       "sector": "CNXIT",
-      "stock": "HCLTECH",
-      "stock_1m": 2.2,
+      "stock": "TECHM",
+      "stock_1m": 3.24,
       "sector_1m": 2.11,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXPHARMA",
+      "stock": "MANKIND",
+      "stock_1m": 10.27,
+      "sector_1m": 9.14,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXFINANCE",
+      "stock": "ICICIBANK",
+      "stock_1m": 17.74,
+      "sector_1m": 16.64,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXPHARMA",
+      "stock": "AUROPHARMA",
+      "stock_1m": 10.15,
+      "sector_1m": 9.14,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXAUTO",
+      "stock": "EICHERMOT",
+      "stock_1m": 11.77,
+      "sector_1m": 10.84,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_HEALTHCARE",
+      "stock": "MANKIND",
+      "stock_1m": 10.27,
+      "sector_1m": 9.45,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXPHARMA",
+      "stock": "TORNTPHARM",
+      "stock_1m": 9.9,
+      "sector_1m": 9.14,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXENERGY",
+      "stock": "SUZLON",
+      "stock_1m": 7.91,
+      "sector_1m": 7.15,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXPSE",
+      "stock": "RVNL",
+      "stock_1m": 7.37,
+      "sector_1m": 6.61,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "BANKNIFTY",
+      "stock": "SBIN",
+      "stock_1m": 18.07,
+      "sector_1m": 17.34,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_HEALTHCARE",
+      "stock": "AUROPHARMA",
+      "stock_1m": 10.15,
+      "sector_1m": 9.45,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "DMART",
+      "stock_1m": 12.0,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_HEALTHCARE",
+      "stock": "TORNTPHARM",
+      "stock_1m": 9.9,
+      "sector_1m": 9.45,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXFMCG",
+      "stock": "GODREJCP",
+      "stock_1m": 14.23,
+      "sector_1m": 13.8,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_IND_DEFENCE",
+      "stock": "HAL",
+      "stock_1m": 11.46,
+      "sector_1m": 11.05,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "BANKNIFTY",
+      "stock": "ICICIBANK",
+      "stock_1m": 17.74,
+      "sector_1m": 17.34,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXFMCG",
+      "stock": "DABUR",
+      "stock_1m": 14.2,
+      "sector_1m": 13.8,
       "signal": "Sector Leader"
     },
     {
       "sector": "CNXMETAL",
       "stock": "ADANIENT",
-      "stock_1m": 1.2,
+      "stock_1m": 1.5,
       "sector_1m": 1.11,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "CNXMETAL",
+      "stock": "NMDC",
+      "stock_1m": 1.5,
+      "sector_1m": 1.11,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "CROMPTON",
+      "stock_1m": 11.83,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_NEW_CONSUMP",
+      "stock": "EICHERMOT",
+      "stock_1m": 11.77,
+      "sector_1m": 11.5,
+      "signal": "Sector Leader"
+    },
+    {
+      "sector": "NIFTY_CONSR_DURBL",
+      "stock": "CROMPTON",
+      "stock_1m": 11.83,
+      "sector_1m": 11.82,
       "signal": "Sector Leader"
     }
   ]
