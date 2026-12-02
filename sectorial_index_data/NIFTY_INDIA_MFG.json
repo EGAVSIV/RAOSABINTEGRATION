@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-18T09:15:00.000",
-        "symbol":"NSE:NIFTY_INDIA_MFG",
-        "open":8369.0,
-        "high":8375.9502,
-        "low":8249.3496,
-        "close":8289.0498,
-        "volume":0.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-21T09:15:00.000",
         "symbol":"NSE:NIFTY_INDIA_MFG",
         "open":8294.2002,
@@ -11000,6 +10989,17 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-02T09:15:00.000",
+        "symbol":"NSE:NIFTY_INDIA_MFG",
+        "open":16165.65,
+        "high":16174.15,
+        "low":16030.2,
+        "close":16037.05,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2022-01-10T09:15:00.000",
         "symbol":"NSE:NIFTY_INDIA_MFG",
@@ -13810,8 +13810,8 @@
         "symbol":"NSE:NIFTY_INDIA_MFG",
         "open":16106.2,
         "high":16297.6,
-        "low":16046.05,
-        "close":16189.75,
+        "low":16030.2,
+        "close":16037.6,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -14470,8 +14470,8 @@
         "symbol":"NSE:NIFTY_INDIA_MFG",
         "open":16254.4,
         "high":16297.6,
-        "low":16155.45,
-        "close":16189.75,
+        "low":16030.2,
+        "close":16037.6,
         "volume":0.0,
         "timeframe":"M"
     }
