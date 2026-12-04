@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-22T09:15:00.000",
-        "symbol":"NSE:CNXPSUBANK",
-        "open":3924.14990234,
-        "high":3976.69995117,
-        "low":3894.39990234,
-        "close":3968.39990234,
-        "volume":684769920.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-23T09:15:00.000",
         "symbol":"NSE:CNXPSUBANK",
         "open":3988.0,
@@ -10997,6 +10986,17 @@
         "low":9377.0,
         "close":9413.8,
         "volume":136091559.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-04T09:15:00.000",
+        "symbol":"NSE:CNXPSUBANK",
+        "open":9414.25,
+        "high":9476.0,
+        "low":9331.85,
+        "close":9429.5,
+        "volume":42873110.0,
         "timeframe":"D"
     },
     {
@@ -21994,9 +21994,9 @@
         "symbol":"NSE:CNXPSUBANK",
         "open":9520.0,
         "high":9753.95,
-        "low":9377.0,
-        "close":9413.8,
-        "volume":587436675.0,
+        "low":9331.85,
+        "close":9431.2,
+        "volume":630312828.0,
         "timeframe":"W"
     },
     {
@@ -25030,9 +25030,9 @@
         "symbol":"NSE:CNXPSUBANK",
         "open":9665.2,
         "high":9753.95,
-        "low":9377.0,
-        "close":9413.8,
-        "volume":405583115.0,
+        "low":9331.85,
+        "close":9430.35,
+        "volume":448464307.0,
         "timeframe":"M"
     }
 ]

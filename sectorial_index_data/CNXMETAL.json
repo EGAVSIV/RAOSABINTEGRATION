@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-22T09:15:00.000",
-        "symbol":"NSE:CNXMETAL",
-        "open":6403.5,
-        "high":6456.95019531,
-        "low":6370.0,
-        "close":6448.85009766,
-        "volume":86536400.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-23T09:15:00.000",
         "symbol":"NSE:CNXMETAL",
         "open":6483.95019531,
@@ -11000,6 +10989,17 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-04T09:15:00.000",
+        "symbol":"NSE:CNXMETAL",
+        "open":11823.45,
+        "high":11830.45,
+        "low":11705.05,
+        "close":11755.75,
+        "volume":19956813.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2011-07-11T09:15:00.000",
         "symbol":"NSE:CNXMETAL",
@@ -19838,9 +19838,9 @@
         "symbol":"NSE:CNXMETAL",
         "open":11943.9,
         "high":12042.8,
-        "low":11792.1,
-        "close":11823.8,
-        "volume":504259323.0,
+        "low":11705.05,
+        "close":11755.4,
+        "volume":524216248.0,
         "timeframe":"W"
     },
     {
@@ -21884,9 +21884,9 @@
         "symbol":"NSE:CNXMETAL",
         "open":11991.85,
         "high":12042.8,
-        "low":11792.1,
-        "close":11823.8,
-        "volume":341559172.0,
+        "low":11705.05,
+        "close":11755.4,
+        "volume":361516097.0,
         "timeframe":"M"
     }
 ]
